@@ -1,0 +1,1528 @@
+0,1,2,3,4,5,6,7,8,9
+Date,Morning Lessons,Overnight & HTF Context,Scheduled Events & News,Chart Insights,Raw Data Insights,Plan & Scenarios,Risk Rules,Pre-Session Checklist,Tactical Focus
+"Thursday, July 3, 2025","Bullish breakout from a tight overnight range ran ~+30 pts — validated using footprint + DOM.
+
+Moving beyond VAH earlier and riding momentum would have captured higher targets.","ES futures are up modestly (~+0.07%) this morning, trading flat into a holiday-shortened session 
+
+The S&P closed at fresh ATHs (~6,227–6,235 zone), driven by optimism on the Vietnam trade deal 
+
+Tight HTF consolidation last night—overnight high/low ranged ~10 pts from VAH to VAL.","08:30 AM – Initial Jobless Claims (expected ~240k; last week ~236k) 
+No Core PCE today, but markets eye tomorrow's NFP.
+
+Watch late-breaking headlines on Trump’s tax-and-spending bill — could sway pre-close momentum 
+",,,"Scenario	Trigger	Setup
+A – Breakout Continuation	Overnight range tight (<10 pts) + open > VAH	Enter on retrace to VWAP or LVN with footprint/DOM confirmation; TP1 = ATR, TP2 = +1.5×ATR
+B – Data Reaction	Claims print deviates ±5k from forecast	Half-size entry fade/resume strategy with delta divergence
+C – Range Fade	Open between VAH–VAL + weak flow	Stay flat until clear imbalance (>150%) visible
+D – Gap-Down Edge	Open < VAL with downside pressure	Consider short on retrace to VAL; cap size at 50% for liquidity","Max 3 trades / day
+
+Risk per trade ≤ $300 (~12 pts)
+
+Daily cap ≤ $500
+
+Start micro lot → scale to mini only after consistent PF > 1.5
+","Confirm VWAP/VAH/VAL plotted on chart
+
+Footprint/DOM active on 1–5 min
+
+Set mid-session reminders at 9:00 AM and 9:25 AM
+
+Flag the 08:30 AM claims release for half-size entry
+
+Monitor for late “tax-bill” headlines pre-close
+
+Avoid entries without footprint + imbalance confirmation","Avoid first 10–15 mins post-open “bleed-off” noise
+
+Emphasize clear footprint + DOM imbalance signals
+
+Be ready for breakout off tight range — plan tiered exits
+
+Mid-session check-in to reaffirm bias or stand aside"
+"Friday, July 4, 2025","Last two sessions saw strong breakout momentum after tight consolidations—entry off VAH/VWAP held well.
+
+Mid-session reminders (9:00 & 9:25) sharply improved trade quality—keep reinforcing.","ES futures slightly lower this morning (~−0.6%) in holiday-thinned volume 
+
+Strong U.S. jobs data yesterday (147k payroll gain, 233k initial claims) supported economic resilience 
+
+Watch NAFTA-style trade tension: Trump announced tariff letters ahead of July 9 deadline ","No major economic prints today — markets likely quiet with U.S. holiday.
+
+Key catalyst: Trade headlines on tariffs and Iran’s NPT commitments 
+
+Crude oil softening on Iran tone — potential influence on energy sector ",,,"Scenario	Trigger	Setup
+A – Breakout Continuation	Open near VAH after tight range & positive flow	Look for retrace to VWAP or LVN + DOM imbalance; TP1=ATR, TP2=1.5×ATR
+B – Holiday Fade	Weak flow + tariff headline surprise	Half-size fade, scale to full only on big divergence
+C – Range Setup	Open within VAH–VAL + flat order flow	Stand aside until clear >150% imbalance breakout
+D – Tariff Shock Edge	Open gap after surprise import tariff note	Trade off retrace with tight stop, cap size at 50% liquidity filter","Max 3 trades
+
+$300 per trade (12 pts)
+
+$500 daily stop
+
+Micro-lot to mini scale rules remain
+
+","VWAP, VAH, VAL loaded on ES chart
+
+DOM & Footprint ready on 1–5 min timeframe
+
+Set alarms for 9:00 AM and 9:25 AM
+
+Monitor any trade/tariff headlines during “holiday light” session
+
+Stay hydrated and mentally set","Be cautious: low volume + macro headlines = chop risk
+
+Lean into breakout only with strong footprints + DOM imbalance
+
+Use tiered exits to capture ATR + extended moves
+
+Use mid-session check points as bias checkpoints"
+"Monday, July 7, 2025","Tariff-driven volatility continues—be prepared for abrupt moves on headlines.
+
+Thin liquidity means setups may fizzle—maintain wide stops and confirm with footprint/DOM.
+
+Mid-session reminders helped maintain discipline in recent sessions—keep them active.","ES futures are down ~0.3% premarket, showing cautious tone ahead of tariff letters and trade negotiations 
+
+OPEC+ increase in oil supply supports energy, while S&P futures caution on trade deadline 
+
+
+HTF holds defined range: 6,475–6,520 (ES continuous front-month) with overnight trading in its lower half.","No major U.S. economic prints today.
+
+Focus on tariff letter developments (Trump to send letters starting midday) 
+
+
+Fed minutes expected later this week — no immediate Fed triggers today.",,,"Scenario	Trigger	Setup
+A – Tariff Breakout	Sharp move post tariff letter	Buy retrace to VWAP/LVN with footprint/DOM confirmation; TP1=ATR, TP2=1.5×ATR
+B – Tariff Fade	Move on rumor without volume	Fade near VWAP/VAH on delta divergence; half-size only
+C – Range/No-Trade Conditions	Open in HTF range & flat flow	Stand aside until >150% imbalance breakout
+D – Energy Flow Edge	Oil direction deviates >1%	Fade or follow energy correlation trades with small size","Max 3 trades/day
+
+$300 risk/trade (~12 pts)
+
+$500 daily max loss
+
+Micro-lots first, scale to mini only on PF > 1.5
+
+Wider stops and half-sizing on headline-driven and thin-volume sessions
+
+","Plot VWAP, VAH, VAL on ES chart
+
+Enable Footprint/DOM on 1–5 min timeframe
+
+Set 9:00 AM and 9:25 AM reminders
+
+Watch for tariff letters post-open
+
+Stay alert for energy sector news
+
+If no confirmed setup by 8:45 ET, stand aside","Expect volatility on tariff news with choppy liquidity
+
+Confirm setups with strong footprint/DOM signals
+
+Use tiered targets: TP1 = ATR, TP2 = 1.5×ATR
+
+Use mid-session checkpoints to reassess bias and conditions
+
+"
+"Tuesday, July 8, 2025","Trade-news volatility persists—tariff headlines have become the main mover.
+
+Extended deadline to August may keep futures in bounce-pulse mode—do not overtrade.
+
+Continued low liquidity: keep stops wide and size cautious.","ES futures are up ~+0.12%, trading in a narrow range overnight as markets react to paused tariffs through August 1 
+
+Risk sentiment is mixed—bounce from headline relief, but dollar and long-term yield pressure remain.
+
+HTF range still between +10/–10 pts around 6,320, with overnight skew slightly bullish.","No scheduled U.S. data today; focus remains on geopolitical signals and OPEC dynamics.
+
+Watch for additional tariff letters or commentary from Trump later in the day 
+investing.com
+bloomberg.com
++4
+tipranks.com
++4
+investing.com
++4
+.
+
+",,,"Scenario	Trigger Conditions	What to Do
+A – Bounce Continuation	Futures open above the overnight range high (~+5 pt gap) with good buying pressure and positive delta on footprint.	Wait for a small pullback to VWAP or a low-volume node. Enter long when you see green footprint imbalance + buy orders absorbed on DOM. TP1 = ATR (~12 pts), TP2 = 1.5×ATR. Stop just below VWAP.
+B – Fade Weak Rebound	If moves up on headlines but lacks volume and stalling delta on footprint.	Short from near overnight high or VWAP. Start small. Look to exit near POC or overnight low. Use tight stops.
+C – Range/No Trade Zone	Opening within overnight range (±5 pts) with low volume and balanced footprint/delta.	Stand aside until a move above range high or below low with imbalance >150%. If nothing by 10 AM ET, treat as range day.
+D – Tariff News Drop	New negative tariff release or geopolitical headline drives >0.5% drop.	Don’t jump in immediately—let it settle. Look for retrace to VWAP/VAL with clean sell imbalance. Enter short with half-size. TP1 = ATR, TP2 = 1.5×ATR, stop wider (~15 pts).","Max 3 trades/day
+
+$300 per trade (~12 pts ES)
+
+Daily stop ≤ $500
+
+Micro lots only—scale on proven PF > 1.5
+
+Always widen stops and half-size in headline or low-volume conditions","Ensure VWAP, VAH, VAL are active
+
+Footprint/DOM charts set to 1–5 min
+
+Set mid-session check reminders at 9:00 and 9:25, but skip if volume <50%
+
+Watch for tariff letters and geopolitical alerts
+
+If no clear setup by 8:45 ET, stand aside
+","Expect dull breakout or choppy bounce range early
+
+No chasing – only trade with clear footprint imbalance
+
+Prioritize entries with dual confirmation (VWAP + DOM + footprint)
+
+Use mid-session checks to reassess bias or confirm continuation"
+"Wednesday, July 9, 2025","Tariff headlines remain the primary market driver—volatility continues around policy announcements.
+
+Delayed tariff deadline to August creates bounce-pulse conditions—avoid overtrading on sudden moves.
+
+Low liquidity remains in effect; continue with cautious sizing and wider stop placements.","ES futures are up ~0.2% premarket as markets digest new 50% tariffs on copper and proposed pharmaceutical/semiconductor tariffs scheduled for August 1 
+marketwatch.com
++13
+reuters.com
++13
+investors.com
++13
+marketwatch.com
+.
+
+Oil prices are inching lower after an OPEC+ production increase eased earlier gains 
+marketwatch.com
++7
+reuters.com
++7
+marketwatch.com
++7
+.
+
+High-dollar environment plus muted global risk tone—HTF remains a ±10 pt band around ~6,235–6,245.","No major U.S. scheduled data today. Focus is on tariff letters being delivered and the Fed minutes due later this week 
+reuters.com
++12
+reuters.com
++12
+reuters.com
++12
+.
+
+Corporate watchers: Nvidia breaks $4T, Tesla news on governance—tech-related surprise flows possible",,,"Scenario	What to Watch For	What to Do
+A – Tariff Bounce	Market opens above yesterday's high with clear buying (strong green footprint + DOM support).	Let it pull back to VWAP or low-volume zone; enter long if buying momentum resumes. Target 1×ATR, trail to 1.5×ATR; stop just below VWAP.
+B – Weak News Reversal	Opens on tariff news but lacks strength—small bars, weak delta.	Fade near overnight high/VWAP. Start small; look to exit near point-of-control or VWAP. Stop at recent highs.
+C – Sideways / No Trade	Opening inside HTF range and no clear flow for the first 30 minutes.	Stay out until a breakout with volume appears (>150% imbalance).
+D – Shock Drop on News	New negative tariff note or Fed minutes surprise drive a >0.5% gap down.	Wait 15 minutes after open. If price retraces to VWAP/VAL with clean selling, short half-size. Target 1×ATR, stop wider (~12 pts).","Max 3 trades/day
+
+$300 risk per trade (~12 pts)
+
+Daily stop limit at $500
+
+Always start micro-lots, scale after consistent performance
+
+Use wider stops and half-sizing in headline-driven or low-volume conditions","VWAP, VAH, VAL plotted
+
+Footprint & DOM enabled (1–5 min)
+
+Mid-session tags set at 9:00 & 9:25, but skip if volume is <50%
+
+Monitor tariff letter deliveries and Nvidia/Tesla headlines
+
+If no valid setup by 8:45 ET, step aside","Expect choppy bounce conditions—only trade when footprint + DOM alignment occurs
+
+Prioritize entries off retracement + imbalance confirmation
+
+Use tiered targets: lock first profit at 1×ATR, trail to 1.5×ATR
+
+Utilize mid-session check-ins only if movement triggers them"
+"Thursday, July 10, 2025","Tariff headline volatility continues to drive markets—approach with caution.
+
+Bounce-and-fade setups have been effective when backed by volume and footprint confirmation.
+
+Mid-session reminders should be triggered by structured breakouts (not time-based) to improve relevance.","ES futures are little changed premarket, as markets digest Trump’s surprise 50% tariffs on copper and Brazil, effective August 1 — futures paused near flat amid cautious sentiment 
+YouTube
+YouTube
++14
+Investopedia
++14
+Reuters
++14
+.
+
+Europe rallied (focused on commodity/industrial sectors), while U.S. futures tread quietly .
+
+HTF range remains ±10 pts around ~6,310, with overnight skew slightly supportive but volume subdued.","No key U.S. data today. Focus on tariff headlines and commodity reactions, especially copper and oil.
+
+U.S. market volume may stay low as investors weigh global trade developments.
+
+Watch any mid-day follow-up on tariff enforcement or comments from Brazil officials.",,,"Scenario	What to Watch For	What to Do
+A – Tariff Bounce	If ES opens above yesterday’s high and buyers show clear strength (green imbalances + buy orders on DOM).	Wait for a pullback to VWAP or low‑volume node. Enter long when buying resumes strongly. TP1 = ATR, TP2 = 1.5×ATR. Stop just below VWAP.
+B – Weak Headline Fade	If a gap occurs from tariff news but volume is light and delta weak.	Fade near the gap extreme with a small size. Exit around overnight POC or VWAP if no follow-through. Tight stop beyond recent high/low.
+C – Range/No Trade	If the open is inside yesterday’s HTF range and footprint/delta are balanced.	Sit tight until a clear breakout with >150% imbalance appears. No trades before 10 AM ET unless momentum confirms direction.
+D – Commodity Shock Edge	If copper or oil spikes and ES reacts; e.g. copper tariff news triggers commodity rally or drop.	Use correlation trades: go long ES on commodity bounce or short on commodity drop, but only after retrace. Half-size entry, target = ATR, stop = ATR + 2 pts.","Max 3 trades/day
+
+$300 per trade (~12 pts ES)
+
+Daily stop limit $500
+
+Start micro–lot only; scale up after proven PF > 1.5
+
+Use wider stops and half‑size entries in headline‑driven or low‑liquidity environments","Confirm VWAP, VAH, VAL plotted
+
+Enable footprint/DOM for 1–5 min timeframes
+
+Set trigger‑based mid‑session alerts (e.g., price moves >5 pts from open)
+
+Monitor copper & oil prices for tariff‑driven shocks
+
+If no clear setup by 8:45 ET, stand aside","Prioritize clarity over impulse—only trade with dual confirmation (VWAP + Footprint/DOM)
+
+Bias lean: neutral/halt until confirmed conviction emerges
+
+Use tiered exits: lock first profit at ATR, then trail to 1.5×ATR
+
+Let mid-session triggers guide re-evaluation, not fixed times"
+"Friday, July 11, 2025","Tariff headline volatility remains central—Canada hit with 35% tariffs → futures down pre-market.
+
+Jobless claims softer than expected (227K vs. 236K forecast) but markets remain cautious due to trade worries.
+
+Tech leadership continues (Nvidia milestones, Delta strength) — plays off sector catalysts have worked well.","ES futures are down ~0.56% pre-market after Canada tariffs news 
+The Wall Street Journal
++10
+Reuters
++10
+TipRanks
++10
+Reuters
+RTTNews
++1
+The Wall Street Journal
++1
+.
+
+Meanwhile, jobless claims fell to 227K, signaling labor resilience .
+
+Nvidia remains at tech-lift highs, but Copper tariffs and oil volatility are overshadowing flows 
+currencynews.co.uk
++15
+finance.yahoo.com
++15
+fxleaders.com
++15
+.
+
+HTF broad range: ±15 pts around ~6,310–6,325, with overnight skew negative.","08:30 AM – Initial Jobless Claims: supportive but overshadowed by trade headlines.
+
+Watch for jet-fuel flow from Delta and AI sector strength continues to power tech.
+
+Keep an eye on any further trade escalation or softening in commodities (copper/oil).",,,"Scenario	Trigger Conditions	What to Do
+A – Trade-Driven Bounce	/ES opens below overnight range low with clear buying pressure or tech-led bounce	Wait for retrace to VWAP or LVN. Enter long when footprint shows green imbalance and DOM absorbs sell orders. TP1 = ATR (~12 pts), TP2 = 1.5×ATR. Stop under VWAP.
+B – Tariff Fade	/ES gaps down on Canada tariff news, lacks volume or footprint delta is fading post-open	Short from near VWAP or overnight low; half-size entry. Target VWAP or POC. Tight stop above VWAP or recent high.
+C – Range/No Trade	Opening inside HTF range ±15 pts with low volume and flat footprint/delta	Remain on sidelines until breakout by >150% imbalance. No trades before 9:00 ET without clear structure.
+D – Commodity Shock Spill	Copper or oil reacts sharply (e.g. copper tariff spike); ES follows or reverses	After retrace to VWAP/VAL, fade or follow move with half-size. First target = ATR, widen stop = ATR + 2 pts.","Max 3 trades/day
+
+$300 risk per trade (~12 pts)
+
+$500 daily stop
+
+Micro lot entries → scale after consistent PF > 1.5
+
+Widen stops & half-size inserts for headline/low-liquidity setups","VWAP, VAH, VAL activated
+
+Footprint & DOM on 1–5 min timeframe
+
+Set trigger-based mid-session alerts (price move >5 pts or tech/copper/airline catalyst)
+
+Monitor Canada trade news, jobless claims, copper/oil moves
+
+If no setup by 8:45 ET, stand aside","Avoid early noise—skip bleed-off 1st 10 min
+
+Confirm entries with footprint + DOM alignment
+
+Use tiered exits: TP1 = ATR, trail to TP2 = 1.5×ATR
+
+Let catalysts (tech, copper, oil flow) trigger mid-session bias check"
+"Monday, July 14, 2025","Tariff drama is still fueling volatility—today’s 30% tariffs on EU/Mexico follow last week’s Canada/copper moves.
+
+Despite shocks, markets remain resilient—recent rebound shows bounce-fade entries can work.
+
+Low volume persists; use cautious sizing and footprint/DOM confirmation before entries.","""ES futures opened ~−0.3% pre-market after Trump’s weekend 30% tariffs on EU/Mexico 
+The Guardian
++10
+Investors
++10
+The Wall Street Journal
++10
+.
+
+The broader backdrop: mixed global reaction—Europe fell, Asia varied; U.S. futures down ~0.3% 
+AP News
+.
+
+High-dollar/commodity themes evident—oil slightly higher, bitcoin near $122k, silver rallying .
+
+HTF range: ~±10 pts around 6,250–6,260—premarket in lower half.""","Major catalyst: June CPI scheduled for Tuesday—watch overnight narrative shifting into CPI release.
+
+Earnings this week from JPMorgan, Citi, Netflix, Nvidia—tech/financial flow may lead.
+
+Continued tariff headlines could shift flows mid-session.",,,"Scenario	Trigger Conditions	What to Do
+A – Tariff Bounce	ES opens near overnight low after tariff drop, footprint/DOM show buying interest	Wait for retrace to VWAP/LVN; enter long on green footprint imbalance + buy absorption on DOM. TP1 = ATR (~12 pts), TP2 = 1.5×ATR; stop just under retrace.
+B – Tariff Fade	ES gaps down >10 pts on weekend tariff news, with weak follow-through volume/delta	Short near VWAP/overnight low; half-size only. Target VWAP/POC; tight stop above value.
+C – Range/No Trade	Open within HTF band (~6,250–6,260), low volume, flat footprint/delta	Stand aside until breakout with >150% imbalance. No trades before 9 AM ET without structure.
+D – CPI Event Prep	Overnight pause before CPI; futures hold steady or fade into CPI event	Stay flat pre-CPI. Post-release, trade with direction after 15 min retrace & footprint confirmation. Half-size entry; target = ATR, stop = ATR + 2 pts.","🧱 Max 3 trades/day
+
+💵 $300 risk per trade (~12 pts ES)
+
+⚠️ Daily stop cap at $500
+
+Start micro-lots → scale after PF > 1.5
+
+Apply wider stops & half-size entries in headline-driven or low-liquidity contexts","VWAP, VAH, VAL charted
+
+Footprint & DOM active (1–5 min)
+
+Set trigger-based mid-session alerts: price move >5 pts or news flow
+
+Monitor CPI release windows and tariff follow-ups
+
+If no trade signals by 8:45 ET, stand aside","Avoid early chop—let retracement or breakout structure form
+
+Entries only with dual confirmation: footprint + DOM
+
+Lock TP1 at ATR, trail to TP2 = 1.5×ATR
+
+Use event triggers to guide mid-session bias—especially around CPI or big stock moves"
+"Tuesday, July 15, 2025","Tech leadership remains strong—Nvidia’s resumed chip sales to China spurred pre-market strength.
+
+Tariff headlines continue to drive flows, but equities have shown resilience.
+
+Inflation risk is back in focus as CPI data is due, suggesting a cautious approach.","ES futures are up ~0.36%, trading near new highs ahead of the CPI report, bolstered by Nvidia (+5%) and bank earnings optimism .
+
+Copper remains elevated post-tariff, though some cooling is suggested by analyst downgrades .
+
+Bitcoin pulled back from record highs (~$123k → ~$117k), which may temper risk flows .
+
+HTF range defined near ±10 pts around ~6,340–6,350, with overnight momentum slightly bullish.","08:30 AM – June CPI release. Watch for upside surprise into 2.7% headline / 3.0% core .
+
+Bank earnings from JPMorgan, Wells Fargo, Citigroup, etc. will shape sector flows .
+
+Nvidia tech update remains a directional driver post-open.",,,"Scenario	Trigger Conditions	What to Do
+A – Tech-Driven Momentum	ES opens above overnight highs with footprint/DOM confirming buying strength, led by Nvidia gains	Trade bounce into VWAP/LVN; enter long on strong footprint + DOM absorption. TP1 = ATR (~12 pts), TP2 = 1.5×ATR. Stop just under retrace.
+B – Post-CPI Pullback Fade	CPI prints hotter than expected and futures spike then stall, delta drying and footprint reversals appear	Short near VWAP or new highs. Half-size entry. Target VWAP/POC; tight stop above recent high.
+C – Range/No Trade	Open inside HTF range with low volume, balanced footprint	Stay sidelined until breakout with >150% imbalance. No trades pre-9 AM without structure.
+D – Copper Influence Edge	Copper holds >$5.50 or drops sharply post-downgrade, and ES fingerprint mirrors	After retrace into VWAP/VAL, trade direction aligning with copper move. Half-size; target = ATR, stop = ATR + 2 pts.","Max 3 trades/day
+
+$300 risk per trade (~12 pts ES)
+
+Daily stop limit $500
+
+Begin with micro-lots; scale on PF > 1.5
+
+Widen stops & half-size on CPI reactions or low liquidity","Confirm VWAP, VAH, VAL plotted
+
+Footprint & DOM active (1–5 min timeframe)
+
+Trigger-based alerts setup—price moves >5 pts or CPI/tech/commodity shifts
+
+Track CPI, bank earnings, Nvidia updates, copper dynamics
+
+If no clear setup by 8:45 ET, stand aside","Let CPI reaction play out—avoid early impulsive trades
+
+Trade bounce or fade only with footprint + DOM confirmation
+
+Lock first profit at ATR; trail to 1.5×ATR
+
+Use real-time cues (price action, CPI data, copper, tech earnings) for mid-session bias checks"
+"Wednesday, July 16, 2025","Tech continues to lead—Nvidia just received export relaunch, but is down slightly premarket (~−0.2%) 
+Schwab Brokerage
++4
+Barron's
++4
+Barron's
++4
+.
+
+Inflation remains a concern—markets awaited CPI, PPI; futures ended mixed as headline numbers yesterday tempered rate-cut hopes 
+The Economic Times
+.
+
+Bank earnings supporting sentiment—Goldman, Morgan Stanley, BoA beat, although ASML warning on tariffs weighed on semis 
+The Economic Times
++4
+Investors
++4
+Barron's
++4
+.","ES futures are flat to marginally lower (~−0.1%), reflecting cautious positioning ahead of inflation and bank earnings 
+Yahoo Finance
+.
+
+Oil & gold mixed; copper unchanged. Bitcoin rose ~2%, signaling risk-on tilt .
+
+HTF range set between 6,250–6,285 (approx. POC ±15 pts). Price hovering mid-low.","08:30 AM – PPI release. Watch for follow-through after CPI.
+
+Bank earnings to expect today: J&J, BAC, GS, MS.
+
+Market focus on AI/tech flow, yields & inflation tone.",,,"Scenario	Trigger Conditions	What to Do
+A – PPI Bounce	ES dips post‑PPI then shows buying via footprint/DOM (green imbalance)	After retrace to VWAP/LVN, enter long with full size. TP1 = ATR (~12 pts); TP2 = 1.5×ATR; stop under VWAP.
+B – Tech/Bank Fade	ES pops on strong earnings but lacks follow‑through (weak delta or stalled tape)	Short near highs or VWAP, half-size entry. Target POC or overnight low; tight stop above value.
+C – Range/No Trade	Open inside HTF range, low volume, flat footprint/delta	Stay sidelined until breakout with >150% imbalance. No trades before 9 AM without structure.
+D – Crypto Tilt Edge	Bitcoin >+2% supports risk-on; ES follows with footprint/DOM alignment	Enter long on retrace to value area with full-size; TP1 = ATR; stop below VWAP.","Max 3 trades/day
+
+$300 risk per trade (~12 pts)
+
+Daily stop cap at $500
+
+Start micro-lots; scale once PF > 1.5
+
+Widen stops and half-size entries in low-liquidity or headline-driven conditions","VWAP, VAH, VAL plotted
+
+Footprint & DOM enabled on 1–5 min
+
+Set trigger-based alerts: price moves >5 pts, PPI, or bank/tech/crypto events
+
+Track PPI, bank earnings (GS, BAC, MS, J&J), Bitcoin
+
+If no trade setup by 8:45 ET, stand aside","Trade only with dual validation: footprint + DOM
+
+Use tiered exits: lock TP1 at ATR, trail toward 1.5×ATR
+
+Let PPI, crypto, and earnings moves dictate bias checks
+
+Screen out market noise—wait for clean flow before sizing up"
+"Thursday, July 17, 2025","Markets have shown resilience on Fed/Fed Chair headlines—initial volatility faded after clarification on Powell 
+The Economic Times
++7
+Reuters
++7
+Reuters
++7
+.
+
+Tech earnings (Nvidia, TSMC, GE) are supporting futures; chip flows remain a key driver 
+Barchart.com
+.
+
+PPI was tame, but underlying inflation pressures persist—curve steepened as Treasury yields rebounded 
+The Economic Times
++15
+Reuters
++15
+Reuters
++15
+.","ES futures are flat to slightly positive, tracking mixed signals from inflation and Fed commentary 
+Yahoo Finance
++2
+Reuters
++2
+Reuters
++2
+.
+
+Nvidia & TSMC earnings buoyed tech (+AI chip strength), though S&P futures remain in consolidation mode .
+
+Oil is steady; crypto (Bitcoin) drifted lower; tech strength suggests bias leans modestly bullish.","At open: Keep an eye on mixed earnings responses—Netflix after-hours, GE Aerospace, PepsiCo.
+
+Late morning: U.S. retail sales and jobless claims are coming in—market reaction to inflation and consumer health .
+
+Monitor Fed-speak updates following Powell denial.",,,"Scenario	Trigger Conditions	What to Do
+A – Tech-Led Bounce	ES opens near overnight high with strong tech flows (green footprint + DOM buying)	Enter long off retrace to VWAP/LVN after footprint + DOM confirmation. TP1 = ATR (~12 pts), TP2 = 1.5×ATR. Stop below VWAP.
+B – Inflation Reaction Fade	ES spikes on retail sales/claims but shows carving, weak delta or stalled tape	Short with half-size near VWAP/resistance. Target POC/overnight low; tight stop just above entry.
+C – Flat/Consolidating	Open near HTF value, early footprint/delta are balanced with low volume	Stand aside until breakout with >150% imbalance or event-driven spike occurs.
+D – Fed-Headline Shock	Powell-related rumors re-emerge or surprise jobs data hits; tape becomes erratic	Wait 15 min post-news, then enter fade or bounce based on retrace + footprint confirmation. Half-size, widen stop; target = ATR.","Max 3 trades/day
+
+$300 risk per trade (~12 pts)
+
+Daily stop limit at $500
+
+Start micro-lots; scale up after PF > 1.5
+
+Widen stops and half-size entries around headline events or low liquidity","VWAP, VAH, VAL plotted
+
+Footprint & DOM active (1–5 min)
+
+Set trigger-based alerts: VR >5 pts, tech earnings shocks, inflation print, Powell headlines
+
+Track earnings (Netflix, GE, PepsiCo), retail sales, jobless claims, Fed commentators
+
+If no setup by 8:45 ET, stand aside","Trade only when footprint + DOM confirm plan
+
+Follow tiered targets: TP1 = ATR; trail to TP2 = 1.5×ATR
+
+Maintain flexibility around mixed earnings and inflation—bias can shift intra-session
+
+Avoid early noise; wait for clear flow or event-triggered structure before risking capital"
+"Friday, July 18, 2025","Stocks closed at all-time highs, buoyed by strong earnings and retail sales—tech and chips continue to lead 
+CME Group
+AP News
++9
+Investors
++9
+The Wall Street Journal
++9
+.
+
+TSMC and Nvidia report strong results, but futures are muted—suggesting caution on chasing immediate follow-through 
+The Australian
++9
+Reuters
++9
+Yahoo Finance
++9
+.
+
+Tariff and Fed rumor risks have been fading into the background but could reemerge; volume remains light—act with discipline.","ES futures are up ~0.1–0.2%, modestly extending yesterday’s gains while digesting Netflix earnings and crypto support 
+Reuters
++6
+SWI swissinfo.ch
++6
+Investors
++6
+.
+
+Nasdaq, S&P, and Dow hit new highs in Asia and Europe—driven by robust chip and consumer data 
+AP News
+.
+
+HTF anchored near 6,390–6,405, with overnight action leaning positive but contained.","No major U.S. macro data today.
+
+Keep an eye on Netflix (post-earnings dip), GE Aerospace, and American Express early results.
+
+Monitor crypto regulation news—potential catalyst in premarket flow.",,,"Scenario	Trigger Conditions	What to Do
+A – Chip–Tech Bounce	ES opens above overnight range with footprint + DOM showing buying (green imbalances)	Enter long on retrace to VWAP/LVN with confirmation. TP1 = ATR (~12 pts), TP2 = 1.5×ATR. Stop just below retrace level.
+B – Post‑Netflix Fade	Futures start flat/high but Netflix stock dips, footprint delta fades	Short near VWAP or pre-open high, half-size. Target VWAP/POC; stop just above recent swing.
+C – Range/No Trade	Open inside HTF band, low volume, neutral footprint/delta	Stand aside until breakout with >150% imbalance or clear flow structure appears.
+D – Crypto Regulation Edge	Any headlines on stablecoin bill or crypto asset moves (+/-1%) and ES reflects same micro-momentum	After retrace to VWAP, trade in direction with half-size. Target = ATR; stop = ATR + 2 pts.","Max 3 trades/day
+
+$300 risk per trade (~12 pts ES)
+
+Daily stop limit $500
+
+Begin micro-lots → scale only after proven PF > 1.5
+
+Wider stops and half-size entries in low-volume or event-led environments","Confirm VWAP, VAH, VAL plotted
+
+Footprint & DOM enabled (1–5 min timeframes)
+
+Set trigger-based mid-session alerts for: ±5‑pt moves, Netflix flows, crypto/reg headlines, chip earnings surprises
+
+Track Netflix, GE Aerospace, American Express, crypto legislation
+
+If no setup by 8:45 ET, stand aside, as flow may remain muted","Prioritize clarity and dual confirmation—no chase trades
+
+Lock TP1 at ATR, trail to TP2 = 1.5×ATR if flow stays strong
+
+Let mid-session cues (Netflix, crypto, chips) guide bias reassessment
+
+Skip early-day noise—stick to high-conviction setups only"
+"Tuesday, July 22, 2025","Futures performance has been muted as markets await earnings and navigate tariff uncertainty—futures recently dipped ~0.1% pre-open 
+The Times of India
++7
+Reuters
++7
+FingerLakes1
++7
+.
+
+GM cited a $1.1B tariff hit; RTX warned on earnings—tariff flows remain relevant and can trigger intra-day fade setups 
+Reuters
++1
+Reuters
++1
+.
+
+Bitcoin continues rallying (above $119K), while oil and gold are easing—crypto strength may underpin risk bias 
+Bloomberg
++3
+Investopedia
++3
+Barron's
++3
+.","ES futures are down ~0.1% to 6,391–6,393, reflecting a subdued start amid earnings anticipation 
+FingerLakes1
++2
+MarketWatch
++2
+TipRanks
++2
+.
+
+Global equity futures steady, anchored near record highs with homebuilder strength in premarket .
+
+HTF value range holds between 6,380–6,410, and overnight action is near the upper-mid band.","08:30 AM – Fed Chair Powell to speak (regulatory conference): risk of market-moving tone.
+
+Big Tech earnings kick off with Alphabet and Tesla tomorrow—today’s tape could reflect early positioning.
+
+Corporate reports today include GM, Coke, RTX—tariff commentary likely in focus.",,,"Scenario	Trigger Conditions	What to Do
+A – Tariff-Driven Fade	Futures gap down >5 pts, footprint shows weak delta post-earnings/tariff mentions	Short near VWAP; half-size. Target POC or overnight low; tight stop above recent high.
+B – Crypto/Tech Momentum	Bitcoin holds >119K and footprint/DOM show green imbalance at open	Wait retrace to VWAP/LVN; enter long on dual confirmation. TP1 = ATR (~12 pts), TP2 = 1.5×ATR; stop just under retrace.
+C – Range/No Trade	Open in HTF band with low volume, balanced footprint/delta	Stand aside until breakout with >150% imbalance. No trades pre-9 AM ET unless structure.
+D – Powell Shock Reaction	Powell’s remarks spark >5-pt move with footprint confirmation	Wait 15 min post-speech, then trade directionally with half-size. Target = ATR; stop = ATR +2 pts.","Max 3 trades/day
+
+$300 risk per trade (~12 pts ES)
+
+Daily stop cap $500
+
+Start micro-lot; scale on PF > 1.5
+
+Use half-size entries & wider stops around high-impact events (earnings, tariffs, Powell)","Ensure VWAP, VAH, VAL plotted
+
+Footprint & DOM active (1–5 min)
+
+Trigger alerts: ±5‑pt moves, Powell speech, tariff earnings flow, Bitcoin levels
+
+Monitor GM/Coke/RTX reports, early Tech lenses (ABT, TSLA outlook)
+
+Stand aside if no clear setup by 8:45 ET","Only enter with footprint + DOM confirmation
+
+Use tiered exits: TP1 = ATR, trail to TP2 if flow remains intact
+
+Be alert for Powell-induced volatility—trade only post-clarification
+
+Let crypto strength or tariff commentary guide bias"
+"Wednesday, July 23, 2025","Futures ended slightly lower yesterday as markets digested mixed earnings (GM, RTX tariff hits vs. Coca‑Cola beat) and waited on trade/tariff clarity 
+CME Group
+Reuters
++1
+Investors
++1
+.
+
+Trade‑deal optimism surged after the U.S.–Japan agreement, lifting ES futures prior to today’s open 
+The Wall Street Journal
++1
+Reuters
++1
+.
+
+Active earnings ahead (Tesla, Alphabet, IBM) require careful flow watching; tariff dialogue with EU/China remains pivotal 
+Yahoo Finance
++6
+Investors
++6
+Investors
++6
+.","ES futures are up ~0.35%, boosted by the U.S.–Japan deal slashing auto tariffs and big‑tech earnings anticipation 
+MarketWatch
++6
+Reuters
++6
+Reuters
++6
+.
+
+Nervous small‑caps (Russell +1%), chipmakers mixed—TI fell on tariff jitters; S&P maintaining record territory .
+
+HTF anchor: 6,390–6,425, with overnight trade tightening in the upper half ahead of major events.","All day: Market reacting to U.S.–Japan trade pact; expect follow-up remarks from the EU, Bessent, Powell.
+
+Post‑close: Key earnings: Tesla, Alphabet, IBM—expect flow into tape today ahead of releases.
+
+Later today: Watch jobless claims & home sales for additional macro context",,,"Scenario	Trigger Conditions	What to Do
+A – Trade‑Deal Momentum	Futures rally +0.3% pre-open with footprint/DOM validating buying strength	Enter long on retrace to VWAP/LVN with green footprint + DOM absorption. TP1 = ATR (~12 pts), TP2 = 1.5×ATR; stop just below retrace.
+B – Tech/Earnings Fade	ES spikes on earnings rumors but shows weak delta or clipping at resistance	Short near VWAP or overnight high; half-size entry. Target POC or overnight low; stop above recent high.
+C – Range/No Trade	Opening inside HTF range with low volume, flat footprint/delta	Stand aside until breakout with >150% imbalance. No trades before 9 AM ET without structure.
+D – Fed/Tariff Headline Pause	Any flash tariff or Fed commentary leads to >5-pt spikes with tape imbalance	Pause for 15 min; after stabilization, trade the direction with half-size into retrace/filter setups. Target = ATR; stop = ATR +2 pts.","Max 3 trades/day
+
+$300 risk per trade (~12 pts ES)
+
+Daily stop cap $500
+
+Start micro‑lot; scale after PF > 1.5
+
+Half‑size & wider stops during headline events or low–liquidity conditions","✅ VWAP, VAH, VAL plotted
+
+✅ Footprint & DOM enabled (1–5 min)
+
+✅ Alerts set: ±5‑pt moves, trade‑deal headlines, earnings flow
+
+✅ Monitor Bessent/Powell remarks, EU trade response, Tesla/Alphabet/IBM pre-close flow
+
+✅ If no clear setup by 8:45 ET → stand aside","Only trade on dual confirmation: footprint + DOM
+
+Use tiered exits: TP1 = ATR; trail to TP2 = 1.5×ATR on sustained flow
+
+Remain flexible—react to trade‑deal or earnings headlines
+
+Prioritize structured, high-conviction entries; avoid noise"
+"Thursday, July 24, 2025","Overnight, Alphabet and Tesla earnings drove a mixed futures reaction—Alphabet up +3.5%, Tesla down ~6% pre-market 
+Reuters
++13
+Reuters
++13
+FingerLakes1
++13
+.
+
+Trade optimism continues to fuel markets: U.S.–EU/Japan trade deals remain in focus, alongside tariff policy commentary 
+The Wall Street Journal
++5
+AP News
++5
+Fortune
++5
+.
+
+Retail investor activity is strong—strategists note increased zero-day options use and equity euphoria 
+MarketWatch
+.","ES futures are flat to +0.1%, riding on trade deal optimism and mixed but strong tech earnings 
+Bloomberg.com
++1
+CME Group
++1
+.
+
+S&P posted numerous new highs (50 new highs), Nasdaq seeing 96 highs—indices near record territory .
+
+Bitcoin steady, oil/gold modest, no major macro prints—but Fed visit scheduled today adds event risk .
+
+HTF band remains ~6,390–6,425, with overnight trade in top half.","All day: President Trump visits the Federal Reserve—Fed commentary expected.
+
+08:30 AM: Jobless claims & consumer sentiment release.
+
+Earnings: IBM, ServiceNow, Dow components before bell.",,,"Scenario	Trigger Conditions	What to Do
+A – Trade‑Deal + Tech Bounce	ES opens flat/up after trade deal headlines + strong tech footprint flow	Enter long on retrace to VWAP/LVN with footprint green imbalance + DOM buy. TP1 = ATR (~12 pts), TP2 = 1.5×ATR; stop just below retrace.
+B – Earnings Fade (Tesla/IBM)	Futures dip post-earnings (Tesla down ~6%, IBM flat/missed) with weak footprint	Short near VWAP or overnight high; half-size entry. Target VWAP/POC, stop just above swing.
+C – Range/No Trade	Open inside HTF band with low volume, flat footprint/delta	Stand aside until breakout (>150% imbalance). No trades before 9 AM ET without structure.
+D – Fed‑Visit Volatility	Trump‑Fed event causes >5-pt swing with tape imbalance	Pause for 15 min post-event, then trade directionally with half‑size on retrace. Target = ATR, stop = ATR +2 pts.","Max 3 trades/day
+
+$300 risk per trade (~12 pts ES)
+
+Daily stop limit $500
+
+Start micro‑lot; scale after PF > 1.5
+
+Use half‑size & wider stops around earnings/event volatility","Plot VWAP, VAH, VAL
+
+Enable Footprint & DOM (1‑5 min)
+
+Set alerts: ±5‑pt moves, trade deal headlines, earnings flow, Fed visit volatility
+
+Monitor Trump‑Fed presser, jobless claims, IBM, SNOW, etc.
+
+If no trade setup by 8:45 ET — stand aside","Only enter with dual confirmation: footprint + DOM
+
+Use tiered exits: TP1 = ATR, trail to TP2 = 1.5×ATR on clean flow
+
+Be patient around Fed visit and earnings noise — wait for retrace structure
+
+Favor setups aligned with trade optimism and tech leadership"
+"Friday, July 25, 2025","S&P 500 and Nasdaq reached fresh record highs, powered by gains in AI and semiconductor leadership (Nvidia, AMD, Alphabet) 
+CME Group
+Investopedia
++6
+Investors
++6
+Seeking Alpha
++6
+.
+
+Tesla plunged 8.2% after downbeat earnings, dragging broader tech sentiment briefly but markets rebounded 
+The Wall Street Journal
++2
+Investors
++2
+AP News
++2
+.
+
+Speculative trading is surging (Goldman’s STI elevated), raising caution about sustainability of the rally 
+Seeking Alpha
++15
+MarketWatch
++15
+Yahoo Finance
++15
+.","ES futures are modestly higher (~+0.1%) as markets digest strong AI flows alongside trade-deal optimism (Japan/EU talks ongoing) 
+AP News
++4
+Reuters
++4
+Investors
++4
+.
+
+Earnings spotlight shines on Intel, Deckers, Newmont—Intel stock down ~6% despite revenue beat; Deckers surged on positive sales forecast .
+
+Bitcoin slipped ~1.9% to ~$116.7K, gold fell while oil rose slightly; yields remain near ~4.41% .
+
+HTF action anchored near 6,360–6,400; price holding near top of range.","Await durable goods orders today—expected decline may shape risk appetite.
+
+Monitor Treasury/Fed headlines, especially post-Trump‑Fed commentary.
+
+Corporate reports: early movers include Deckers, Intel, Newmont.",,,"Scenario	Trigger Conditions	What to Do
+A – AI/Trade-Deal Continuation	Futures are up pre-open; footprint/DOM confirm buying strength in tech/semi names	Enter long on retrace to VWAP/LVN with green imbalance + DOM confirmation. TP1 = ATR (~12 pts), TP2 = 1.5×ATR; stop just below retrace.
+B – Tech Fade (Tesla/Intel)	Stock surprise (Tesla/Intel) weakens futures flow—footprint delta fades or stalls	Short near VWAP or overnight high, half-size. Target POC or overnight low; stop above recent swing.
+C – Range/No Trade	Open within value range, flat delta, low volume	Stand aside until breakout >150% imbalance. No trade before 9 AM ET unless structure.
+D – Data/Headline Shock	Durable goods or Fed headlines trigger >5-pt swing with imbalance	Pause 15 min, then trade directionally on retrace + footprint/DOM confirmation. Half-size; target = ATR; stop = ATR+2 pts.","Max 3 trades/day
+
+$300 risk per trade (~12 pts ES)
+
+Daily stop cap at $500
+
+Begin micro-lots; scale after PF > 1.5
+
+Use half-size & wider stops around headline or volatile flows","Confirm VWAP, VAH, VAL plotted
+
+Footprint & DOM active (1‑5 min)
+
+Set alerts: ±5‑pt moves, earnings flows (Intel, Deckers), durable goods data, Fed commentary
+
+Monitor Bitcoin, oil/gold moves, speculative signal trends
+
+If no clean setup by 8:45 ET → stand aside","Trade only on dual confirmation: footprint + DOM
+
+Tiered profit structure: TP1 = ATR, trail toward TP2 = 1.5×ATR if flow persists
+
+Let earnings and macro surprises define intraday bias
+
+Stay cautious amid rising speculative activity and record highs"
+"Monday, July 28, 2025","""U.S. stock futures climbed Sunday night after a U.S.–EU trade deal that capped EU tariffs at 15%, easing fears of escalation 
+The Wall Street Journal
++9
+Reuters
++9
+MarketWatch
++9
+.
+
+Markets closed last week at record highs; tech and AI sector gains drove momentum while broader sentiment remained strong 
+The Economic Times
+.
+
+Tesla surged ~1.7% pre-market after finalizing a $16.5B AI chip deal with Samsung—confidence in AI flow resurfaces despite prior earnings worries 
+The Economic Times
++2
+Investopedia
++2
+Reuters
++2
+.""","""ES futures are trending up ~0.3–0.4% this morning, with Nasdaq futures leading (~0.6%) on optimism around trade and tech bullishness 
+MarketWatch
++7
+Barchart.com
++7
+CME Group
++7
+.
+
+Bitcoin is slightly lower (~‑0.3%), oil up ~1.2%, gold flat, and the 10-year Treasury yield at ~4.407% .
+
+HTF value zone remains anchored near 6,380–6,410, with price early action showing strong upper-band bias into fresh highs.""","This week: Major tech earnings (Meta, Microsoft, Amazon, Apple) dominate sentiment.
+
+Federal Reserve policy meeting begins—key focus: rate guidance and PCE outlook.
+
+China/India trade negotiations ongoing—potential risk center if EU optimism falters ",,,"Scenario	Trigger Conditions	Action Plan
+A – Trade + Tech Continuation	Futures gap up > 0.3%, footprint/DOM confirm strong buying in tech/AI names	Enter long on retrace to VWAP/LVN with dual confirmation. TP1 = 1×ATR (~12 pts); TP2 = 1.5×ATR; stop just below retrace.
+B – Tesla/AI Fade Setup	ES up but no supportive flow after Tesla pop or other chip headlines	Short near VWAP or overnight high, half-size entry; target POC or low, tight stop above swing.
+C – Range/No Trade	Opening within HTF band, flat footprint/delta, light volume	Stand aside until breakout with >150% imbalance. No early trades before 9 AM ET absent structure.
+D – Fed/Trade Shock Reaction	Unexpected policy or macro headline causes >5‑pt swing with tape misalignment	Pause for 15 min, then trade the direction with footprint/DOM confirmation. Trade half-size; target = ATR; stop = ATR +2 pts.","Max 3 trades/day
+
+$300 risk per trade (~12 pts ES)
+
+Daily stop cap: $500
+
+Start micro-lots; only scale once PF >1.5
+
+Use half-size entries and wider stops around event volatility","Ensure VWAP, VAH, VAL are plotted
+
+Confirm Footprint & DOM active (1–5 min)
+
+Set alerts for: ±5‑pt futures moves, trade-deal updates, Tesla flow, Fed commentary, upcoming tech earnings
+
+Monitor macro themes: EU deal clarity, China/India trade risk, major tech names, yield moves (~4.40%)
+
+If no clarity by 8:45 ET → stand aside","Trade only with dual confirmation: footprint + DOM
+
+Use tiered exits: TP1 = ATR; trail to TP2 = 1.5×ATR if flow remains clean
+
+Prioritize structured setups aligned with trade momentum and tech flow
+
+Avoid chasing news-driven pops—adhere to retrace + order-flow confirmation"
+29th,"Futures bounced again as a U.S.–EU trade deal capped EU tariffs at ~15%, extending the S&P and Nasdaq into record-high territory  ￼.
+	•	The rally has followed broad participation recently, but caution remains warranted ahead of major macro/economic prints and key tech earnings.
+","ES futures are currently trading up 0.24–0.28% pre-open, with Nasdaq futures stronger (~+0.4%), reflecting steady risk-on flows amid earnings anticipation and trade talk optimism  ￼ ￼.
+	•	Semiconductor stocks are rebounding and the dollar is weakening—underpinning tech momentum. HTF value remains near 6,400–6,430, with overnight action clustering near the top band  ￼.","Fed meeting begins today: policymakers are expected to hold rates steady, but Powell’s tone will carry weight.
+	•	Corporate earnings: UnitedHealth, Boeing, Visa, Mastercard reporting; investors will parse data for consumer/inflation signals.
+	•	Ongoing U.S.–China negotiations likely extend current truce ahead of the August 1 deadline—trade headlines remain sensitive  ￼.
+",,,"Scenario A – Trade & Tech Continuation
+If ES futures open >0.3% higher supported by confirmed tech and AI strength—and footprint/DOM show strong order flow—the tactical bias is long. Look for a retrace to VWAP or LVN, and only enter when footprint imbalance and DOM absorption align. Use ATR targets (first: ~12 pts; second: ~18 pts) and stops just below the retracement.
+
+Scenario B – Divergence Fade
+If futures rise but tech/earnings flows (e.g., UnitedHealth or Boeing) fail to sustain momentum—or if footprint remains weak—bias toward a fade. Enter short near VWAP or overnight resistance, half-size entry only, targeting POC or early lows. Keep stop tight above recent swing highs.
+
+Scenario C – Inside Range (No Trade)
+If price opens inside HTF value range with muted volume and balanced footprint/delta, stand aside until clear direction emerges. Wait for breakout marked by >150% imbalance before engaging—for clean, structure-defined setups after 9 AM ET.
+
+Scenario D – Macro or Fed Shock
+If unexpected Fed tone or trade headlines trigger a sharp 5‑point or more move with unconfirmed tape, pause for at least 15 minutes. Once tape stabilizes, consider directional entries on retracement with dual confirmation, half-size sizing only, and ATR-based targets.","•	Maximum 3 trades/day
+	•	Risk ~$300/trade (~12 pts ES)
+	•	Daily loss cap $500
+	•	Start micro-lots and scale only with PF > 1.5
+	•	Use half-size entries and wider stops around Fed/emerging macro risk","Confirm plotted levels: VWAP, VAH, VAL
+	•	Enable Footprint & DOM tools on 1–5-minute charts
+	•	Set alerts for ±5‑pt futures moves, Fed commentary, tech earnings, trade updates
+	•	Monitor speculative flows: semiconductor stocks, bond yields (~4.38%), and dollar levels
+	•	If setup remains unclear by 8:45 AM ET → stand aside","	•	Only enter after dual confirmation: footprint + DOM
+	•	Apply tiered exit strategy: TP1 = ATR (~12 pts), TP2 = 1.5×ATR with trailing stop if flow remains intact
+	•	Prioritize catalyst-driven, structural setups—don’t trade noise
+	•	Be especially cautious of initial Fed meeting and major earnings flow"
+30th,"A new U.S.–EU trade deal caps tariffs at ~15% on EU imports, easing fears of escalation—trade optimism underpins recent futures strength  ￼.
+	•	Tesla rebounded ~3.5% after a sharp decline; Musk cautioned that upcoming quarters may still be “rough” as margins tighten  ￼.
+	•	Investors brace for the Federal Reserve decision and rate guidance, with macro headlines likely to dominate intraday sentiment  ￼.","ES futures are trading up ~ 0.12% pre-open, while Nasdaq futures are stronger (~ +0.23%)—reflecting risk appetite amid earnings anxiety and policy uncertainty  ￼.
+	•	Higher timeframe profile shows value area held between 6,460–6,480, with some fade into overnight POC support (~6,460) on profit-taking flows  ","Today at 2:00 PM ET: FOMC rate decision and press conference—expect volatility based on Powell’s tone.
+	•	Corporate earnings: UnitedHealth and Merck reported weak results overnight, dragging financial sentiment early session  ￼ ￼.
+	•	Tariff uncertainty persists: While the EU‑US deal is signed, Treasury signals possible adjustments if investment benchmarks aren’t met  ￼.
+",,,"Scenario A – Trade & Tech Continuation
+If futures open with clean buy flow and tech momentum (e.g. Tesla, semis), bias long. Enter on retrace to VWAP or LVN only with footprint imbalance + DOM absorption. Target: ATR (~12 pts) then 1.5×ATR (~18 pts). Stop just below retracement.
+
+Scenario B – Divergence Fade
+If UnitedHealth, Merck, or tech earnings underwhelm—and footprint/delta remain weak—lean fade. Short near VWAP or overnight highs with half-size position; target POC or early session lows, stop just above recent swing.
+
+Scenario C – Inside Range (No Trade)
+If price opens within HTF value band (~6,460–6,480) with muted volume and neutral footprint character, stand aside until structure emerges. Wait for breakout (>150% imbalance) before engaging, especially after 9:00 AM ET.
+
+Scenario D – Fed/Policy Shock Reaction
+If unexpected Fed tone or trade commentary triggers >5‑pt swings unconfirmed by tape, pause for ~15 minutes. If follow‑through arrives with footprint/DOM validation, take directional retracement trade with half-size position and ATR-based targets.
+","Max 3 trades/day
+	•	$300 risk per trade (~12 pts ES)
+	•	Daily max loss $500
+	•	Begin micro-lots; scale only after PF > 1.5
+	•	Use half-size and wider stops during Fed commentary/events","Plot VWAP, VAH, VAL
+	•	Enable Footprint & DOM on 1–5 min charts
+	•	Set alerts for: ±5‑pt futures moves, FOMC press tone, trade‑deal follow-ups, healthcare/earnings misses
+	•	Monitor Treasury yield (~4.38%), Tesla/semis flow, breadth signals
+	•	If no clean setup by 8:45 AM ET → stand aside","Only enter on dual confirmation: footprint + DOM
+	•	Use tiered exits: TP1 = 1×ATR; TP2 = 1.5×ATR with trailing stops if flow remains clean
+	•	Prioritize catalyst-aligned trades, avoid chasing noise
+	•	Remain cautious into FOMC decision and follow-up headlines"
+31st,"	•	Big Tech earnings from Meta (+12%) and Microsoft (+8.5‑9%) lifted futures sharply pre-market, reinforcing AI/cloud leadership  ￼.
+	•	However, easing investor optimism on rate cuts has reduced pre‑cut probability to ~45‑50%, injecting caution into risk perception  ￼.
+	•	Faced with high valuations and fading short‑term momentum, the tape may prefer structural setups over aggressive entries.","	ES futures are higher by ~0.9%, with Nasdaq up ~1.2%, compounding earlier momentum into new record levels  ￼ ￼.
+	•	Trade developments: new 15% tariff pact with South Korea, easing risk; copper prices fell on revised U.S. copper import duty guidance  ￼.
+	•	HTF value anchored near 6,430–6,460. Overnight action pushed into upper value, while POC ~6,460 acted as support.","	08:30 AM ET: June PCE inflation report expected at +2.5% YoY (Core ~2.7%)—Fed’s preferred gauge.
+	•	Tech earnings continue post-close: Amazon, Apple to report tonight.
+	•	Watch for FX movement and bond yields (~10‑yr at 4.348%) for sentiment signals .
+",,,"Scenario A – Trade & Tech Continuation
+If ES futures hold strong on clean tech flow (e.g. Meta/Microsoft strength), bias long. Wait for a retrace to VWAP or LVN, and enter only when footprint imbalances and DOM confirm institutional demand. Target TP1 = ATR (~12 pts), TP2 = 1.5×ATR; stop just below retracement.
+
+Scenario B – Divergence Fade
+If futures rally but volume/delta weakens or major earnings firms (e.g. Amazon/Apple) disappoint early, shift to fade bias. Look for price failure near VWAP/highs, open short on failed auction structure with half-size; target POC or early session low, stop above recent high.
+
+Scenario C – Inside Range (No Trade)
+If price opens narrowly inside HTF value (6,430–6,460) with muted footprint and low volume, stand aside. No trades before 9:00 AM ET unless breakout is confirmed by >150% imbalance and structure emerges.
+
+Scenario D – Macro/PCE Shock Reaction
+If PCE prints surprise to the upside and triggers >5‑pt move with unconfirmed order flow, pause trading for 15 minutes. Reassess once tape stabilizes; if follow-through aligns with footprint/DOM, trade directionally into retracement with half-size and ATR-based targets.","	•	Max 3 trades/day
+	•	Risk ≤ $300 per trade (~12 pts ES)
+	•	Daily loss cap $500
+	•	Start micro‑lots; scale only after PF > 1.5
+	•	Use half-size entries & wider stops around high-impact events
+","	Confirm levels: VWAP, VAH, VAL plotted
+	•	Footprint & DOM enabled (1‑5 min frames)
+	•	Alerts set for ±5‑pt open moves, PCE release, macro surprises, and tech earnings flow
+	•	Monitor bond yields, speculative breadth signals (e.g. meme stock activity fading)
+	•	If setup remains unclear by 8:45 AM ET, stand aside","•	Only enter on dual confirmation: footprint + DOM alignment
+	•	Use tiered exits: TP1 = ATR; TP2 = 1.5×ATR with trailing if flow remains clean
+	•	Prioritize structured, catalyst-driven setups; avoid chasing momentum on euphoria alone
+	•	Watch carefully around PCE release tone
+"
+1st,,,,,,,,,
+2025-08-07,"• Core Principle: Embrace momentum on powerful prints with a primary bias towards follow-through, not fade. Implement mid-session prompts for disciplined decision-making and create a tiered exit plan.
+
+• Yesterday’s Lessons & Debrief: Use structured exits and reinforce mid-morning checkpoints. Widen stops on macro headline setups and add logic to bypass mid-session checkpoints during low-volume days.
+
+• Weekly Lessons & Debrief: Create a Tariff Shock Tiered Template and add a Liquidity Filter. Refine Mid-Session Logic and add a Stop Adjustment Rule.
+
+• Monthly Lessons & Debrief: Define gap threshold and add a tech rebound clause. Introduce flow-based mid-session prompts and watch copper and bitcoin for macro flow cues.
+
+• Execution Cue: Add Event-Driven Alert Logic and a Tiered Exit Strategy. Implement a Fed Rumor Pause Rule and a Crypto Bias Overlay.
+
+• Contextual Note: It's crucial to take advantage of market volatility by actively trading. A proactive approach to buying and selling can help in risk management.","• HTF Structure:
+The yearly VWAP is at 5931.54296875, with the upper band at 6087.06591796875 and the lower band at 5776.02001953125. The quarterly VWAP is at 6334.21240234375, with the upper band at 6361.361328125 and the lower band at 6307.0634765625. The monthly VWAP is at 6328.6865234375, with the upper band at 6348.9755859375 and the lower band at 6308.3974609375. There are no HVNs or LVNs on these timeframes.
+
+• Prior RTH Narrative:
+The intraday VWAP is at 6372.6396484375, with the POC at 6367.5, VAH at 6385.5, and VAL at 6339.0. The upper band is at 6383.77099609375 and the lower band at 6361.50830078125. The overnight high and low are at 6426.75 and 6255.0 respectively. There are no HVNs or LVNs on this timeframe.
+
+• Overnight Auction:
+The overnight auction saw a high of 6426.75 and a low of 6255.0. The DOM POC is at 6367.5, with the VAH at 6385.5 and the VAL at 6338.75. The VWAP is at 6372.62109375. 
+
+• Contextual Notes:
+The recent delta is -112, indicating a negative imbalance and potential trapped traders on the short side. There are no notable imbalances or cum delta extremes on the footprint. The DOM shows a POC at 6367.5, with the VAH at 6385.5 and the VAL at 6338.75. The VWAP is at 6372.62109375, indicating a slight skew to the upside.
+
+• Auction Type Bias:
+Given the negative recent delta and the lack of HVNs or LVNs, the auction type bias is towards the downside. However, the VWAP skew and the DOM stacking suggest potential upside movement. Traders should be cautious of potential reversals and watch for signs of trapped traders and directional imbalance.","The intraday VWAP is slightly higher than the quarterly and monthly VWAPs, indicating a potential short-term bullish bias. However, the POC is slightly lower than the VWAP, suggesting a potential pullback. The ON_High and ON_Low suggest a wide trading range for the day.","If the price opens above the intraday VWAP and stays above the POC, we could see a continuation of the uptrend with potential resistance at the ON_High.
+If the price opens below the intraday VWAP and stays below the POC, we could see a short-term reversal with potential support at the ON_Low.
+If the price opens within the VAH and VAL, we could see a range-bound trading day with potential resistance at the VAH and support at the VAL.","Monitor the price action around the intraday VWAP and POC for potential trading opportunities. Be aware of the wide trading range suggested by the ON_High and ON_Low. Also, keep an eye on the DOM liquidity levels for potential changes in market sentiment.",,,,
+2025-08-08,"• Core Principle: Embrace momentum on powerful prints with a primary bias towards follow-through, not fade. Implement mid-session prompts for disciplined decision-making and create a tiered exit plan to lock in ATR target and extend with footprint confirmation.
+
+• Yesterday’s Lessons & Debrief: Use structured exits and reinforce mid-morning checkpoints. Add thin-volume alert for holiday or half-day sessions and widen stops by ~2–3 pts on macro headline setups. 
+
+• Weekly Lessons & Debrief: Add logic to bypass mid-session checkpoints during low-volume days and pre-check for holiday distortions in order flow or VWAP behavior. Create a Tariff Shock Tiered Template and add a Liquidity Filter for volume and headline shock.
+
+• Monthly Lessons & Debrief: Define gap threshold and add tech rebound clause. Introduce flow-based mid-session prompts and continue risk discipline and footprint/DOM confirmation rigor. 
+
+• Execution Cue: Use conditional mid-session triggers tied to volatility or price levels. Monitor copper and bitcoin for macro flow cues and add clear cut-offs for gap strategy decisions.
+
+• Contextual Note: Recognize major moves like Nvidia as valid directional bias signals. Include structured plan for Fed minutes or other macro data responses. Keep refinement on retrace + footprint/DOM confirmation and disciplined bias alignment.","• HTF Structure:
+Given the lack of data for yearly, quarterly, and monthly VWAP, it's challenging to establish a clear HTF structure. However, the presence of LVNs at 4.0 and 7.0 in the yearly and quarterly VWAP respectively, suggests potential areas of low interest where price may struggle to find support or resistance. 
+
+• Prior RTH Narrative:
+Without specific RTH data, we can only infer from the available information. The DOM data shows a POC at 6367.5, suggesting this was a key level of interest during the prior RTH session. The VAH and VAL at 6385.25 and 6338.75 respectively, indicate a relatively tight range, suggesting a lack of directional conviction.
+
+• Overnight Auction:
+The overnight auction saw a high of 6426.75 and a low of 6239.5. This suggests a wider range than the prior RTH session, indicating potential increased volatility or a shift in sentiment. The lack of VWAP data makes it difficult to determine the skew or compression of the auction.
+
+• Contextual Notes:
+The recent delta of 78 in the footprint data suggests a potential directional imbalance, with more aggressive buying than selling. However, the lack of imbalances or extremes in the cumulative delta indicates a lack of strong institutional commitment. The absence of ATR data makes it difficult to assess the volatility context.
+
+• Auction Type Bias:
+Given the lack of clear VWAP data and the presence of LVNs at 4.0 and 7.0, the bias for the upcoming auction could be towards testing these lower value areas. The recent positive delta suggests a potential short-term bullish bias, but the lack of strong cumulative delta extremes or imbalances tempers this view. The overnight range expansion could suggest a potential for increased volatility and range extension in the upcoming session.","11:47 | Money-supply growth and a wave of rate cuts outside the U.S. are propelling stocks, says this fund manager | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+10:57 | ‘Stagflation is coming to the U.S.,’ says this economist. Here’s what it means for the dollar, bonds and stocks. | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+20:09 | Miran tapped by Trump for Fed governor post. But it’s just temporary — here’s why. | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+19:39 | What’s at stake for oil prices ahead of Trump’s Friday deadline for Russia-Ukraine cease-fire | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+12:56 | Trump calls for Intel’s CEO to go. Lawmakers have focused on his ties to China. | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact","If the price breaks above the overnight high at 6426.75, we could see a bullish scenario with potential resistance at the LVN of 7.0 from the quarterly VWAP context.
+If the price breaks below the overnight low at 6239.5, we could see a bearish scenario with potential support at the LVN of 4.0 from the yearly VWAP context.
+If the price stays within the overnight range, we could see a range-bound scenario with potential resistance at the VAH of 6385.25 and potential support at the VAL of 6338.75.","Given the neutral macro bias and intraday context, it would be prudent to wait for clear signals from the order flow and footprint charts before taking a position. The scheduled news events could also have a significant impact on the market sentiment and volatility, so it would be important to monitor their impact closely.",,,,
+2025-08-11,"• Core Principle: Embrace momentum on powerful prints with a primary bias towards follow-through, not fade. Implement mid-session prompts for disciplined decision-making and create a tiered exit plan.
+
+• Yesterday’s Lessons & Debrief: Use structured exits and reinforce mid-morning checkpoints. Add thin-volume alert for holiday or half-day sessions and widen stops on macro headline setups.
+
+• Weekly Lessons & Debrief: Add logic to bypass mid-session checkpoints during low-volume days. Pre-check for holiday distortions in order flow or VWAP behavior. Create a Tariff Shock Tiered Template and refine Mid-Session Logic.
+
+• Monthly Lessons & Debrief: Define gap threshold and add tech rebound clause. Introduce flow-based mid-session prompts and watch copper and bitcoin for macro flow cues.
+
+• Execution Cue: Trigger-Based Mid-Session Checks only if ±5 pts move occurs. No trades started during notable Treasury auctions. Preserve range/trade filters and wait for clear breakout with volume confirmation.
+
+• Contextual Note: Recognize major moves like Nvidia as valid directional bias signals. Include structured plan for Fed minutes or other macro data responses. Use conditional mid-session triggers tied to volatility or price levels. Keep refinement on retrace + footprint/DOM confirmation and disciplined bias alignment.","• HTF Structure:
+The HTF structure is currently undefined due to the lack of VWAP data for the yearly, quarterly, and monthly timeframes. However, we do have a notable LVN at 4.0 on the yearly timeframe and 7.0 on the quarterly timeframe. These LVNs could potentially act as significant support or resistance levels in the future. 
+
+• Prior RTH Narrative:
+The prior RTH narrative is also undefined due to the lack of VWAP data. However, the DOM data shows a POC at 6367.5, VAH at 6385.25, and VAL at 6338.75. This indicates a relatively tight range, suggesting a potential compression in the market. 
+
+• Overnight Auction:
+The overnight auction saw a high of 6426.75 and a low of 6239.5. This indicates a relatively wide range, suggesting potential volatility in the market. The lack of VWAP data makes it difficult to determine the direction of the auction.
+
+• Contextual Notes:
+The recent delta is 78, indicating a potential directional imbalance in the market. However, the lack of imbalances and cum_delta_extremes in the footprint data suggests that this imbalance may not be significant. The ATR(14) is 2.41, indicating relatively low volatility.
+
+• Auction Type Bias:
+Given the lack of VWAP data and the relatively tight range indicated by the DOM data, the auction type bias is currently undefined. However, the presence of LVNs at 4.0 and 7.0 on the yearly and quarterly timeframes respectively, as well as the recent delta of 78, suggest a potential for volatility and directional movement in the market. Traders should be on the lookout for potential breakouts from these levels and any signs of trapped traders.","18:49 | Why the market is shrugging off Nvidia's 15% fee on AI chip sales to China | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+18:43 | Trump tried slowing China’s AI development. He may have hurt Nvidia instead. | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+18:08 | Trump hints at extending trade truce with China. What it would mean for tariffs. | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+16:41 | Is tariff inflation finally here? Consumer prices might show biggest increase of the year. | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+15:56 | Jim Cramer says concerns about Nvidia selling chips to China are 'nonsense' | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact","If the market opens above the POC and maintains above the VAH, we could see a bullish scenario with potential targets at the ON High and beyond.
+If the market opens below the POC and maintains below the VAL, we could see a bearish scenario with potential targets at the ON Low and beyond.
+If the market opens within the value area and stays within the VAH and VAL, we could see a range-bound scenario with potential trades at the extremes of the value area.","Monitor the scheduled news events closely as they could have a significant impact on market sentiment and volatility. The news events are mostly related to China and tariffs, which could have a significant impact on the ES futures market. Be prepared for potential spikes in volatility around these news events.",,,,
+2025-08-12,"• Core Principle: Embrace momentum on powerful prints and create a tiered exit plan. Implement mid-session prompts for disciplined decision-making. 
+
+• Yesterday’s Lessons & Debrief: Bias strongly toward momentum continuation off VAH/VWAP if data surprises to the upside. Use structured exits and reinforce mid-morning checkpoints. Widen stops on macro headline setups and add logic to bypass mid-session checkpoints during low-volume days.
+
+• Weekly Lessons & Debrief: Pre-check for holiday distortions in order flow or VWAP behavior. Add a Liquidity Filter and refine Mid-Session Logic. Add a Stop Adjustment Rule and a Neutral Bias Lock-In when open is quiet and low volume.
+
+• Monthly Lessons & Debrief: Add a Tech Catalyst Clause and a Fed/Event Scenario. Use conditional mid-session triggers tied to volatility or price levels. Keep refinement on retrace + footprint/DOM confirmation and disciplined bias alignment.
+
+• Execution Cue: Monitor copper >10% for macro flow insight; incorporate into scenario A/B. Use 5‑pt moves or major sector moves to fire check prompts. Reevaluate bias post-catalyst, not just at fixed times.
+
+• Contextual Note: Define gap threshold, add tech rebound clause, introduce flow-based mid-session prompts, and watch copper and bitcoin for macro flow cues. If ES recovers into the range with tech strength, bias shifts to bounce focus. Continue risk discipline and footprint/DOM confirmation rigor.","Given that the context data is not provided, I will provide a general structure for the 'Overnight & HTF Context' in institutional auction format:
+
+• HTF Structure:
+- Identify the location of the yearly, quarterly, monthly, and weekly VWAPs. If they are clustered together, this indicates a VWAP compression which could lead to a significant move once the market breaks out of this range.
+- Look for LVNs (Low Volume Nodes) on the HTF. These are price levels where the market has spent little time in the past and could act as potential turning points or areas of acceleration.
+- Consider the ATR(14) value of 3.23. If the market is moving more than this on a daily basis, it could indicate increased volatility and potential trading opportunities.
+
+• Prior RTH Narrative:
+- Analyze the previous RTH (Regular Trading Hours) session. Look for any signs of directional imbalance, such as a strong uptrend or downtrend.
+- Identify any trapped traders from the previous session. These are traders who are stuck in losing positions and could potentially add fuel to a move in the opposite direction.
+- Consider the closing price in relation to the intraday VWAP. If the market closed above the VWAP, this could indicate bullish sentiment. If it closed below, this could indicate bearish sentiment.
+
+• Overnight Auction:
+- Analyze the overnight trading session. Look for any significant moves or changes in the market structure.
+- Consider the opening price in relation to the intraday VWAP. If the market opened above the VWAP, this could indicate bullish sentiment. If it opened below, this could indicate bearish sentiment.
+- Look for any signs of DOM (Depth of Market) stacking. This is when there is a large number of limit orders at a particular price level and could act as a potential support or resistance level.
+
+• Contextual Notes:
+- Consider any relevant news or economic data that could impact the market.
+- Take note of any significant changes in the Footprint chart. This shows the volume traded at each price level and can provide insights into the market's order flow.
+
+• Auction Type Bias:
+- Based on the above analysis, determine the likely auction type for the upcoming trading session. This could be a balanced auction (indicating a range-bound market), a directional auction (indicating a trending market), or a transitional auction (indicating a potential change in market direction).","18:49 | Why the market is shrugging off Nvidia's 15% fee on AI chip sales to China | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+18:43 | Trump tried slowing China’s AI development. He may have hurt Nvidia instead. | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+18:08 | Trump hints at extending trade truce with China. What it would mean for tariffs. | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+16:41 | Is tariff inflation finally here? Consumer prices might show biggest increase of the year. | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+15:56 | Jim Cramer says concerns about Nvidia selling chips to China are 'nonsense' | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact","Scenario 1: Responsive Fade - If the market reacts negatively to the news events, we could see a responsive fade. Look for a break below the VWAP with a target of the lower ATR(14) level of 3.23.
+Scenario 2: Initiative Break - If the market shrugs off the news and continues to push higher, look for a break above the VWAP with a target of the upper ATR(14) level of 3.23.","IF the market breaks below the VWAP AND the footprint shows aggressive selling, THEN consider a short position with a target of the lower ATR(14) level. IF the market breaks above the VWAP AND the footprint shows aggressive buying, THEN consider a long position with a target of the upper ATR(14) level. Monitor the DOM for confirmation of these moves. The Step 5 tags do not influence execution as they are not provided.
+Tags: None",None,None,,
+,,,,,,,,,
+,,,,,,,,,
+2025-08-13,"• Core Principle: Embrace momentum on powerful prints with a primary bias towards follow-through, not fade. Implement mid-session prompts for disciplined decision-making and create a tiered exit plan to lock in ATR target and extend with footprint confirmation.
+
+• Yesterday’s Lessons & Debrief: Bias strongly toward momentum continuation off VAH/VWAP if data surprises to the upside. Use structured exits and reinforce mid-morning checkpoints to reassess bias and flow. Add thin-volume alert for holiday or half-day sessions and widen stops on macro headline setups.
+
+• Weekly Lessons & Debrief: Add logic to bypass mid-session checkpoints during low-volume days. Pre-check for holiday distortions in order flow or VWAP behavior. Add a Liquidity Filter for volume and headline shock, and refine Mid-Session Logic to issue alerts only if price movement or retrace exceeds threshold.
+
+• Monthly Lessons & Debrief: Define gap threshold for fade strategy activation. Add tech rebound clause and introduce flow-based mid-session prompts. Watch copper and bitcoin for macro flow cues and if ES recovers into the range with tech strength, shift bias to bounce focus.
+
+• Execution Cue: Use conditional mid-session triggers tied to volatility or price levels. Keep refinement on retrace + footprint/DOM confirmation and disciplined bias alignment. Monitor copper for macro flow insight and use 5‑pt moves or major sector moves to fire check prompts.
+
+• Contextual Note: Add Event‑Driven Alert Logic for TSMC, Nvidia, Retail Sales–triggered mid-session checks. Implement a tiered exit strategy with trailing stop on clean momentum. Upon flash headlines, stand aside for 15 minutes and reassess. Tie crypto strength to bullish momentum scenarios and set triggers to TSMC, Netflix, crypto, and Fed commentary.","• HTF Structure:
+The yearly VWAP is at 5941.27 with the upper band at 6099.23 and the lower band at 5783.31. The quarterly VWAP is at 6346.75, showing a significant increase from the yearly VWAP. The monthly VWAP is at 6368.51, indicating a slight increase from the quarterly VWAP. The weekly VWAP is at 6444.57, showing a continued upward trend. The intraday VWAP is at 6481.72, indicating a potential for a bullish market. There are no significant LVNs or HVNs to note.
+
+• Prior RTH Narrative:
+The market has been showing a consistent upward trend with the VWAP increasing from the yearly to the intraday timeframe. This indicates a strong buying pressure in the market. The ATR(14) is at 2.93, suggesting a moderate level of volatility.
+
+• Overnight Auction:
+The overnight auction is neutral with a compressed buying pattern. The POC is at 6480.5, with the VAH at 6488.0 and the VAL at 6468.0. The VWAP is at 6481.72, indicating a slight skew towards the buying side. The recent delta is at 3, suggesting a slight directional imbalance towards the buyers.
+
+• Contextual Notes:
+The market is showing a consistent upward trend with the VWAP increasing across all timeframes. The intraday VWAP is higher than the weekly, monthly, and quarterly VWAPs, indicating a potential for a bullish market. The market is also showing a slight directional imbalance towards the buyers. The DOM is showing a POC at 6480.5, indicating a potential area of interest for traders.
+
+• Auction Type Bias:
+The auction type bias is towards the buyers, as indicated by the upward trend in the VWAP and the slight directional imbalance towards the buyers. The market is also showing a compressed buying pattern, indicating a potential for a bullish market. Traders should be aware of potential areas of interest at the POC and the VWAP.","20:00 | Earnings — SEBC SEBC | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — ESEA ESEA | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — GAHC GAHC | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — CREX CREX | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — FMTO FMTO | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — CRWS CRWS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SNAL SNAL | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MSIF MSIF | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — NIHK NIHK | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MGRM MGRM | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — NCNA NCNA | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — ATER ATER | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — INLX INLX | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — ARAY ARAY | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — TTNP TTNP | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — DESP DESP | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — ALLO ALLO | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — VRME VRME | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PRLD PRLD | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — GIPR GIPR | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — ABTI ABTI | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — CSCO CSCO | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — ATAO ATAO | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — GAUZ GAUZ | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — GWRS GWRS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — GLBE GLBE | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PRPO PRPO | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — IVFH IVFH | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PAGS PAGS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SCLX SCLX | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — BTTC BTTC | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — KAYS KAYS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — LVLU LVLU | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — BDL BDL | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — KPLT KPLT | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — BABA BABA | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — FIHL FIHL | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — CCAP CCAP | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SPRY SPRY | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — INIS INIS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — LUCD LUCD | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MBRX MBRX | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PPYA PPYA | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — BPTH BPTH | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — AYRO AYRO | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MSGM MSGM | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MHH MHH | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — CATX CATX | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MSAI MSAI | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — JOB JOB | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — INVZ INVZ | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — GFR GFR | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — WKSP WKSP | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SDST SDST | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — CINT CINT | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MNOV MNOV | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — EQX EQX | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PRKR PRKR | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — BMTX BMTX | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — BEAT BEAT | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SHMN SHMN | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — CAAS CAAS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SSYS SSYS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — KE KE | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PFGC PFGC | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MCVT MCVT | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — TMXN TMXN | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — RNW RNW | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — LPA LPA | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — CTGO CTGO | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — EAT EAT | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — KMDA KMDA | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SYTA SYTA | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — COHR COHR | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — AMS AMS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MGIC MGIC | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — CRMT CRMT | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SPIR SPIR | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — CWD CWD | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SURG SURG | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — VXRT VXRT | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — HYPR HYPR | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — XOS XOS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — ARCO ARCO | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PRFX PRFX | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — FRD FRD | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SPNS SPNS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — XPON XPON | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — IBTA IBTA | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — KITT KITT | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — QMCI QMCI | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — LGVN LGVN | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — LVO LVO | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — LOAR LOAR | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — TOI TOI | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — ZDPY ZDPY | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — DLO DLO | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — EPSN EPSN | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — BDVC BDVC | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — DYAI DYAI | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SARO SARO | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SLNH SLNH | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SRKE SRKE | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MCBK MCBK | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — FVR FVR | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — GTCH GTCH | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — BLBX BLBX | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — RMHI RMHI | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — ASFH ASFH | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — RDCM RDCM | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MSGE MSGE | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — FLYX FLYX | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — TAYD TAYD | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MRX MRX | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — JBS JBS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — ALVO ALVO | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — CDXS CDXS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — TRIB TRIB | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — IGTA IGTA | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SBC SBC | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — BORR BORR | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PYPD PYPD | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SMXT SMXT | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — RRGB RRGB | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SFL SFL | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — AAPI AAPI | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — IDAI IDAI | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PDSB PDSB | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — VNRX VNRX | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — NDLS NDLS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — GORV GORV | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — AMMJ AMMJ | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — BNAI BNAI | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PETS PETS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — GHG GHG | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — BRFH BRFH | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SMTI SMTI | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — GRYP GRYP | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — MIRA MIRA | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — TRAW TRAW | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — CAN CAN | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — NEON NEON | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — SCND SCND | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — DDS DDS | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PODC PODC | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PRPH PRPH | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — PHGE PHGE | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — EWCZ EWCZ | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+20:00 | Earnings — DTI DTI | Medium | Forecast: N/A | Previous: N/A | Cue: Watch for gaps/volatility; align with VWAP levels
+15:28 | Amazon Web Services CEO: I told my own teenager to develop this No. 1 'most important skill' to succeed in the AI age | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+16:08 | Three NFL teams are now worth over $10 billion — and one of them cost just $500 when it was founded | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+16:26 | Why a jumbo Fed rate cut in September would ‘come across as panicky’ | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+16:34 | Cisco’s growing AI demand sparks earnings beat, but the stock is falling | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+16:42 | Will Powell use Jackson Hole speech to push back on hopes for September rate cut? | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact","- Responsive Fade: If the price fails to break above the daily VAH and falls back towards the VWAP, look for a potential short trade with a target at the daily VAL.
+- Initiative Break: If the price breaks above the daily VAH with strong buying activity, look for a potential long trade with a target at the upper band of the daily range.","['- If the price approaches the daily VAH, monitor the DOM and footprint for signs of strong buying activity. If confirmed, consider a long trade with a target at the upper band of the daily range.', '- If the price falls back towards the VWAP, monitor the DOM and footprint for signs of strong selling activity. If confirmed, consider a short trade with a target at the daily VAL.', '- The neutral and compressed market state suggests a potential breakout scenario. Monitor the DOM and footprint for signs of strong buying or selling activity that could trigger a breakout.']
+Tags: {'vwap_skew': 'neutral', 'vwap_compression': 'compressed', 'delta_bias': 'buying'}","{'vwap_skew': 'neutral', 'vwap_compression': 'compressed', 'delta_bias': 'buying'}","{'tsv': True, 'ocr': False}",,
+2025-08-13,"• Core Principle: Embrace momentum on powerful prints with a primary bias towards follow-through, not fade. Implement mid-session prompts for disciplined decision-making and create a tiered exit plan to lock in ATR target and extend with footprint confirmation.
+
+• Yesterday’s Lessons & Debrief: Use structured exits with TP1 = ATR, TP2 = 1.5×ATR or trail. Reinforce mid-morning checkpoints at 9:00 and 9:25 to reassess bias and flow. Add thin-volume alert for holiday or half-day sessions and widen stops by ~2–3 pts on macro headline setups.
+
+• Weekly Lessons & Debrief: Add logic to bypass mid-session checkpoints during low-volume days. Pre-check for holiday distortions in order flow or VWAP behavior. Create a Tariff Shock Tiered Template and add a Liquidity Filter for volume <70% of normal and headline shock.
+
+• Monthly Lessons & Debrief: Refine Mid-Session Logic to issue 9:00 or 9:25 alert if price movement or retrace exceeds threshold. Add Stop Adjustment Rule to widen stop by +2–3 pts on headline gaps. Lock-In neutral bias when open is quiet (+/−0.1%) and low volume.
+
+• Execution Cue: Use 5‑pt moves or major sector moves (like airlines/copper) to fire check prompts. Reevaluate bias post-catalyst, not just at fixed times. Define gap threshold for strategy decisions (>10pt gap fade vs. range day rules).
+
+• Contextual Note: Continue risk discipline and footprint/DOM confirmation rigor. Use conditional mid-session triggers tied to volatility or price levels. Include structured plan for Fed minutes or other macro data responses. Monitor copper and bitcoin for macro flow cues.","• HTF Structure:
+The yearly VWAP is at 5941.27 with a band width of 315.92, indicating a wide range of price action over the year. The quarterly VWAP is at 6346.75, showing a significant increase from the yearly VWAP, suggesting a bullish trend. The monthly VWAP is at 6368.51, indicating a continuation of the bullish trend. The weekly VWAP is at 6444.57, showing a slight increase from the monthly VWAP. The intraday VWAP is at 6481.72, indicating a bullish trend on the day.
+
+• Prior RTH Narrative:
+The prior RTH narrative shows a neutral to compressed buying environment. The ATR(14) is at 2.93, indicating a relatively low volatility environment. The DOM POC is at 6467.75, indicating a strong level of interest at this price. The DOM VAH and VAL are at 6469.75 and 6428.75 respectively, indicating a narrow range of price action.
+
+• Overnight Auction:
+The overnight auction shows a bullish bias with the VWAP at 6481.72. The POC is at 6480.5, indicating a strong level of interest at this price. The VAH and VAL are at 6488.0 and 6468.0 respectively, indicating a narrow range of price action.
+
+• Contextual Notes:
+The VWAP compression and skew from the yearly to the intraday VWAP indicates a strong bullish trend. The lack of LVNs suggests a lack of price rejection, further supporting the bullish trend. The recent delta of 3 in the footprint suggests a slight buying imbalance. The DOM stacking at the POC indicates a strong level of interest at this price.
+
+• Auction Type Bias:
+The auction type bias is bullish, supported by the upward trend in the VWAP from the yearly to the intraday timeframe. The lack of LVNs and the DOM stacking at the POC further support this bullish bias. Trapped traders may be present at the lower end of the VWAP bands, potentially providing further buying pressure.","16:05 | CSCO Earnings | MEDIUM | Forecast: EPS 0.995 | Previous: EPS 0.99 | Cue: Correlation risk for ES
+20:11 | Mediterranean chain Cava lowers forecast after disappointing same-store sales growth | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+20:17 | Food costs remain high—and could rise further with tariffs | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+21:16 | China’s courtyard workshops are reviving rural economies — and running up revenue figures in the millions | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+21:24 | Trump says the Fed should cut interest rates. Bessent says this is by how much. | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+21:42 | Stocks too expensive for your taste? This bargain-hunting strategy can yield big returns with less risk. | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact","- Responsive Fade: If the market approaches the daily VWAP and shows signs of rejection (e.g., high volume selling), we could see a responsive fade back towards the POC. Target would be the POC, with a stop above the VWAP. This scenario is supported by an ATR of 2.93.
+- Initiative Break: If the market breaks above the daily VWAP with high volume buying, we could see an initiative break towards the upper band. Target would be the upper band, with a stop below the VWAP.","If the market approaches the daily VWAP and the footprint shows high volume selling, then consider a short position targeting the POC, with a stop above the VWAP. If the market breaks above the daily VWAP and the footprint shows high volume buying, then consider a long position targeting the upper band, with a stop below the VWAP. The neutral and compressed tags suggest a lack of clear directional bias, so be prepared to switch between these two scenarios as the market conditions change.
+Tags: {'vwap_skew': 'neutral', 'vwap_compression': 'compressed', 'delta_bias': 'buying'}","{'vwap_skew': 'neutral', 'vwap_compression': 'compressed', 'delta_bias': 'buying'}","{'tsv': True, 'ocr': False}",,
+2025-08-13,"• Core Principle: Embrace momentum on powerful prints and create a tiered exit plan. Implement mid-session prompts for disciplined decision-making. 
+
+• Yesterday’s Lessons & Debrief: Use structured exits and reinforce mid-morning checkpoints. Widen stops on macro headline setups and add logic to bypass mid-session checkpoints during low-volume days.
+
+• Weekly Lessons & Debrief: Add a Liquidity Filter for low volume and headline shock. Refine Mid-Session Logic and add a Stop Adjustment Rule for headline gaps. 
+
+• Monthly Lessons & Debrief: Define gap threshold and add a tech rebound clause. Introduce flow-based mid-session prompts and watch copper and bitcoin for macro flow cues.
+
+• Execution Cue: Trigger-Based Mid-Session Checks only if ±5 pts move occurs. No trades started during notable Treasury auctions. Preserve range/trade filters and wait for clear breakout with volume confirmation.
+
+• Contextual Note: Continue risk discipline and footprint/DOM confirmation rigor. Use conditional mid-session triggers tied to volatility or price levels. Keep refinement on retrace + footprint/DOM confirmation and disciplined bias alignment.","• HTF Structure:
+The yearly VWAP is at 5941.27 with the upper band at 6099.23 and the lower band at 5783.31. The quarterly VWAP is at 6346.75, showing a significant increase from the yearly VWAP, indicating a bullish trend. The monthly VWAP is at 6368.51, showing a slight increase from the quarterly VWAP, further confirming the bullish trend. The weekly VWAP is at 6444.57, showing a continued bullish trend. The intraday VWAP is at 6481.72, showing a slight increase from the weekly VWAP. There are no LVNs or HVNs identified.
+
+• Prior RTH Narrative:
+The prior RTH narrative shows a neutral and compressed market with buying activity. The ATR(14) is at 2.93, indicating a relatively low level of volatility. The footprint shows a recent delta of 3, indicating a slight bullish bias.
+
+• Overnight Auction:
+The overnight auction shows a VWAP of 6481.72, with the POC at 6480.5. The VAH is at 6488.0 and the VAL is at 6468.0. The band width is at 8.17, indicating a relatively tight range. There are no LVNs or HVNs identified.
+
+• Contextual Notes:
+The market is showing a clear bullish trend on all timeframes, from yearly to intraday. The VWAP is consistently increasing, indicating a strong buying pressure. The market is also showing a compressed state, indicating a potential breakout. The footprint shows a slight bullish bias, further confirming the bullish trend. The DOM shows no significant stacking or imbalances.
+
+• Auction Type Bias:
+Given the consistent bullish trend on all timeframes, the auction type bias is bullish. The market is showing a strong buying pressure, with the VWAP consistently increasing. The market is also showing a compressed state, indicating a potential breakout. The footprint shows a slight bullish bias, further confirming the bullish trend. The DOM shows no significant stacking or imbalances, indicating a balanced market.","16:05 | CSCO Earnings | MEDIUM | Forecast: EPS 0.995 | Previous: EPS 0.99 | Cue: Correlation risk for ES
+17:12 | A top Wall Street strategist who says ‘this is the best investing environment ever’ is in the running to be the next Fed chair | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+17:20 | ‘I’m confused!’ Why does President Trump want a rate cut so badly? What’s Wall Street’s view? | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+20:26 | Why a jumbo Fed rate cut in September would ‘come across as panicky’ | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+20:42 | Will Powell use Jackson Hole speech to push back on hopes for September rate cut? | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+21:06 | Trump-Putin meeting: Here’s what their summit in Alaska could mean for oil prices | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact","Chart1_RTHPriceCheck.tsv:
+        [ID0] ESU25-CME [CBV][M]  7500 Volume #3 Unnamed: 1 Unnamed: 2  ... Unnamed: 24 Unnamed: 25 [ID2] Time Range Highlight
+count                                         50         50         50  ...           0           0                         50
+unique                                        50         40         34  ...           0           0                         40
+top                         2025-08-05  15:51:17    6331.00    6335.75  ...         NaN         NaN                       6331
+freq                                           1          4          4  ...         NaN         NaN                          4
+mean                                         NaN        NaN        NaN  ...         NaN         NaN                        NaN
+std                                          NaN        NaN        NaN  ...         NaN         NaN                        NaN
+min                                          NaN        NaN        NaN  ...         NaN         NaN                        NaN
+25%                                          NaN        NaN        NaN  ...         NaN         NaN                        NaN
+50%                                          NaN        NaN        NaN  ...         NaN         NaN                        NaN
+75%                                          NaN        NaN        NaN  ...         NaN         NaN                        NaN
+max                                          NaN        NaN        NaN  ...         NaN         NaN                        NaN
+
+[11 rows x 27 columns]
+
+DAY_VWAP.tsv:
+        [ID0] ESU25-CME [CBV][M]  5000 Volume #7 Unnamed: 1 Unnamed: 2  ... Unnamed: 60 Unnamed: 61  [ID4] Time Line
+count                                         50         50         50  ...          50          50               50
+unique                                        40         39         36  ...           1           1                1
+top                                      6354.00    6340.50    6353.00  ...           0           0                0
+freq                                           3          3          4  ...          50          50               50
+mean                                         NaN        NaN        NaN  ...         NaN         NaN              NaN
+std                                          NaN        NaN        NaN  ...         NaN         NaN              NaN
+min                                          NaN        NaN        NaN  ...         NaN         NaN              NaN
+25%                                          NaN        NaN        NaN  ...         NaN         NaN              NaN
+50%                                          NaN        NaN        NaN  ...         NaN         NaN              NaN
+75%                                          NaN        NaN        NaN  ...         NaN         NaN              NaN
+max                                          NaN        NaN        NaN  ...         NaN         NaN              NaN
+
+[11 rows x 63 columns]
+
+DefaultSpreadsheetStudy.tsv:
+        [ID0] ESU25-CME [CBV][M]  180000 Volume #9 Unnamed: 1 Unnamed: 2  ... Unnamed: 43  Unnamed: 44 [ID2] VbP Visible Bars
+count                                           50         50         50  ...          50           50                     50
+unique                                          48         47          7  ...           1            1                      1
+top                                        5953.75    5955.50     180000  ...           0            0                      0
+freq                                             2          2         44  ...          50           50                     50
+mean                                           NaN        NaN        NaN  ...         NaN          NaN                    NaN
+std                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+min                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+25%                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+50%                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+75%                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+max                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+
+[11 rows x 46 columns]
+
+DOM_Spreadsheet.tsv:
+        [ID0] ESU25-CME[M] #5 Unnamed: 1 Unnamed: 2  ... Unnamed: 24  Unnamed: 25 [ID1] VBP - Session Start Time to End
+count                      50         50         50  ...          50           50                                    50
+unique                     27         26         48  ...           1            1                                     1
+top                   6380.00    6380.25        449  ...           0            0                                     0
+freq                        5          6          2  ...          50           50                                    50
+mean                      NaN        NaN        NaN  ...         NaN          NaN                                   NaN
+std                       NaN        NaN        NaN  ...         NaN          NaN                                   NaN
+min                       NaN        NaN        NaN  ...         NaN          NaN                                   NaN
+25%                       NaN        NaN        NaN  ...         NaN          NaN                                   NaN
+50%                       NaN        NaN        NaN  ...         NaN          NaN                                   NaN
+75%                       NaN        NaN        NaN  ...         NaN          NaN                                   NaN
+max                       NaN        NaN        NaN  ...         NaN          NaN                                   NaN
+
+[11 rows x 27 columns]
+
+Footprint.tsv:
+        [ID0] ESU25-CME[M]  Renko 8t #2          Unnamed: 1 Unnamed: 2  ...         Unnamed: 35         Unnamed: 36 [ID1] Numbers Bars Calculated Values
+count                                50                  50         50  ...                  50                  50                                    0
+unique                               50                  50         50  ...                  50                  50                                    0
+top                  0.5203251838684082  0.4796747863292694      40400  ...  1.0573476552963257  1.1469534635543823                                  NaN
+freq                                  1                   1          1  ...                   1                   1                                  NaN
+
+[4 rows x 38 columns]
+
+Market_Profile_Blocks.tsv:
+        [ID1] ESU25-CME [CBV][M] #1 - Period: 1 Days, TPOs: 0.50 x 30 min    ... Formula Source Sheet #1.  Enter and modify formulas for this sheet on Sheet1
+count                                                   0                    ...                                                  0                          
+unique                                                  0                    ...                                                  0                          
+top                                                   NaN                    ...                                                NaN                          
+freq                                                  NaN                    ...                                                NaN                          
+
+[4 rows x 4 columns]
+
+Sheet_Month.tsv:
+        [ID0] ESU25-CME [CBV][M]  180000 Volume #9 Unnamed: 1 Unnamed: 2  ... Unnamed: 43  Unnamed: 44 [ID2] VbP Visible Bars
+count                                           50         50         50  ...          50           50                     50
+unique                                          48         46          8  ...           2            2                      2
+top                                        6041.00    6042.00     180000  ...           0            0                      0
+freq                                             2          2         43  ...          49           49                     49
+mean                                           NaN        NaN        NaN  ...         NaN          NaN                    NaN
+std                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+min                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+25%                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+50%                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+75%                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+max                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+
+[11 rows x 46 columns]
+
+Sheet_Qtr.tsv:
+        [ID0] ESU25-CME [CBV][M]  540000 Volume #12 Unnamed: 1 Unnamed: 2  ... Unnamed: 43  Unnamed: 44 [ID2] VbP Visible Bars
+count                                            50         50         50  ...          50           50                     50
+unique                                           45         50         18  ...           2            2                      2
+top                                         6162.25    6249.25     540000  ...           0            0                      0
+freq                                              3          1         33  ...          49           49                     49
+mean                                            NaN        NaN        NaN  ...         NaN          NaN                    NaN
+std                                             NaN        NaN        NaN  ...         NaN          NaN                    NaN
+min                                             NaN        NaN        NaN  ...         NaN          NaN                    NaN
+25%                                             NaN        NaN        NaN  ...         NaN          NaN                    NaN
+50%                                             NaN        NaN        NaN  ...         NaN          NaN                    NaN
+75%                                             NaN        NaN        NaN  ...         NaN          NaN                    NaN
+max                                             NaN        NaN        NaN  ...         NaN          NaN                    NaN
+
+[11 rows x 46 columns]
+
+Sheet_Yrly.tsv:
+        [ID0] ESU25-CME [CBV][M]  Daily #13 Unnamed: 1 Unnamed: 2  ... Unnamed: 24 Unnamed: 25 [ID1] Main VWAP (ECIVwapV1.5)
+count                                     0          0          0  ...          50          50                            50
+unique                                    0          0          0  ...           1           1                             1
+top                                     NaN        NaN        NaN  ...           0           0                             0
+freq                                    NaN        NaN        NaN  ...          50          50                            50
+
+[4 rows x 27 columns]
+
+Spreadsheet_Weekly_.tsv:
+        [ID0] ESU25-CME [CBV][M]  50000 Volume #6 Unnamed: 1 Unnamed: 2  ... Unnamed: 52  Unnamed: 53 [ID2] VbP - 1 Weeks
+count                                          50         50         50  ...          50           50                  50
+unique                                         45         45          3  ...          31           35                  50
+top                                       6307.00    6296.25      50000  ...      6314.5      6287.25    6302.30615234375
+freq                                            3          2         48  ...          12            5                   1
+mean                                          NaN        NaN        NaN  ...         NaN          NaN                 NaN
+std                                           NaN        NaN        NaN  ...         NaN          NaN                 NaN
+min                                           NaN        NaN        NaN  ...         NaN          NaN                 NaN
+25%                                           NaN        NaN        NaN  ...         NaN          NaN                 NaN
+50%                                           NaN        NaN        NaN  ...         NaN          NaN                 NaN
+75%                                           NaN        NaN        NaN  ...         NaN          NaN                 NaN
+max                                           NaN        NaN        NaN  ...         NaN          NaN                 NaN
+
+[11 rows x 55 columns]","- Scenario 1: If we see a break above the daily VAH with strong buying volume and a positive delta on the footprint, we could see initiative buying towards the weekly VWAP. Target would be the weekly VWAP + 1 ATR.
+- Scenario 2: If we fail to break above the daily VAH and see selling volume increase with a negative delta on the footprint, we could see responsive selling towards the daily VAL. Target would be the daily VAL - 1 ATR.","If we see a break above the daily VAH with strong buying volume on the DOM and a positive delta on the footprint, consider a long position towards the weekly VWAP. If we fail to break above the daily VAH and see selling volume increase on the DOM with a negative delta on the footprint, consider a short position towards the daily VAL. The neutral and compressed tags suggest a potential range-bound market, so be cautious of false breakouts and consider taking profits at the first sign of reversal.
+Tags: {'vwap_skew': 'neutral', 'vwap_compression': 'compressed', 'delta_bias': 'buying'}","{'vwap_skew': 'neutral', 'vwap_compression': 'compressed', 'delta_bias': 'buying'}","{'tsv': True, 'ocr': False}",

@@ -1,0 +1,28 @@
+digraph G7FX_Workflow {
+	rankdir=LR size=10
+	OCR [label="OCR Extraction
+(VWAP / POC / LVN)" color="#4CAF50" fontcolor=white shape=box style=filled]
+	TSV [label="Sierra TSV Data
+(OHLC, DOM, Footprint)" color="#2196F3" fontcolor=white shape=box style=filled]
+	GPT [label="GPT Processing
+(Morning Prep, Tactical Alerts)" color="#9C27B0" fontcolor=white shape=ellipse style=filled]
+	Sheets [label="Google Sheets
+(Memory: Lessons, Trends, Logs)" color="#FFC107" fontcolor=black shape=box style=filled]
+	PDF [label="Institutional PDF
+(Structured Report)" color="#FF5722" fontcolor=white shape=box style=filled]
+	WebSocket [label="Sierra WS Live Feed
+(Real-Time DOM & Delta)" color="#009688" fontcolor=white shape=box style=filled]
+	Alerts [label="Live Tactical Alerts
+(DOM & Footprint Events)" color="#E91E63" fontcolor=white shape=ellipse style=filled]
+	OCR -> GPT [label="VWAP / POC / LVN"]
+	TSV -> GPT [label="HTF Context,
+Overnight High/Low,
+ATR"]
+	GPT -> PDF [label="Institutional Prep"]
+	GPT -> Sheets [label="Morning Prep Logs"]
+	Sheets -> GPT [label="Lessons & Trends" dir=both]
+	WebSocket -> Alerts [label="Event Detection
+(Liquidity, Delta Flip)"]
+	Alerts -> PDF [label="Append Tactical Alerts"]
+	Alerts -> Sheets [label="Log Live Alerts"]
+}

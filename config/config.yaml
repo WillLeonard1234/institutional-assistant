@@ -1,0 +1,97 @@
+# G7FX – config.yaml (Hybrid: FF econ + Finnhub earnings/headlines)
+
+openai_api_key: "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"
+openai_models:
+  default: "gpt-4o"
+  lite: "gpt-4o-mini"
+
+google_sheet_url: "https://docs.google.com/spreadsheets/d/1A9L1TOp163e7IS76iW-2WnfCWoheGMK6xmIEdRhQ97c/edit?gid=0#gid=0"
+google_spreadsheet_url: "https://docs.google.com/spreadsheets/d/1A9L1TOp163e7IS76iW-2WnfCWoheGMK6xmIEdRhQ97c/edit?gid=0#gid=0"
+service_account_file: "C:\\institutional-assistant\\GoogleSheetCreds.json"
+google_service_account: "C:\\institutional-assistant\\GoogleSheetCreds.json"
+
+sierra_source_dir: "C:\\SierraChart\\Data"
+data_base_dir: "C:\\institutional-assistant\\data"
+charts_dir: "C:\\institutional-assistant\\charts"
+output_dir: "C:\\institutional-assistant\\reports"
+ohlc_file: "C:\\SierraChart\\Data\\Chart1_RTHPriceCheck.tsv"
+
+timezone: "America/New_York"
+
+# Econ from ForexFactory (no API); Finnhub enriches earnings/headlines.
+news_source: "finnhub"
+finnhub_api_key: "d29o8qpr01qvhsfubks0d29o8qpr01qvhsfubksg"
+watch_tickers: ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META"]
+earnings_mode: strict 
+ff_assume_local_time: true
+event_countries: ["USD", "EUR", "GBP", "JPY", "CNY", "CAD"]
+event_impacts: ["High", "Medium", "Low"]
+max_headlines: 5
+
+news_rss_sources:
+  - name: "Reuters US Markets"
+    url: "https://feeds.reuters.com/reuters/USmarketsNews"
+  - name: "WSJ Markets"
+    url: "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
+  - name: "CNBC Top News"
+    url: "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+  - name: "MarketWatch Top"
+    url: "https://www.marketwatch.com/feeds/topstories"
+
+news_min_score: 2
+news_keyword_weights:
+  "s&p": 5
+  "s&p 500": 5
+  "spx": 4
+  "es": 3
+  "federal reserve": 5
+  "fed": 5
+  "fomc": 5
+  "interest rate": 4
+  "rates": 2
+  "inflation": 4
+  "cpi": 5
+  "ppi": 4
+  "pce": 4
+  "ism": 3
+  "gdp": 3
+  "jobs": 3
+  "nonfarm": 4
+  "unemployment": 3
+  "payrolls": 3
+  "treasury": 4
+  "bond": 3
+  "yield": 3
+  "recession": 3
+  "oil": 3
+  "opec": 3
+  "china": 3
+  "tariff": 3
+  "russia": 3
+  "ukraine": 3
+  "vix": 2
+  "apple": 2
+  "microsoft": 2
+  "nvidia": 3
+  "amazon": 2
+  "google": 2
+  "meta": 2
+
+ocr_image: "C:\\institutional-assistant\\charts\\rth_snapshot.png"
+
+# Flat schedule keys for scheduler.py compatibility
+schedule:
+  morning_prep_et: "08:30"
+  tactical_update_1_et: "09:00"
+  tactical_update_2_et: "09:25"
+  evening_review_et: "17:00"
+
+live_mode:
+  enable_websocket: true
+  vwap_breach_alert: true
+  delta_flip_alert: true
+  liquidity_event_alert: true
+
+
+
+

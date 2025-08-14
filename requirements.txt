@@ -1,0 +1,11 @@
+openai
+gspread
+oauth2client
+pytesseract
+pandas
+matplotlib
+reportlab
+apscheduler
+websocket-client
+pillow
+PyYAML

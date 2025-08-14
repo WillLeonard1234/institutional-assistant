@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "new-g7fx-trading-automation",
+  "private_key_id": "308c44a66e148c6f8cfb393324c68dd801babb0e",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCvTmKN0uTdgMRL\nY/TF8S3nouyK+l/a6ejoZL3/QQyUxt7vZH2b2Zi0WyI71xXLF/v/4h8D4pWqfGSO\nmHQUtPoaLXLccs0jhVBTffTjeomVPItRF4ZBB9Lm8tIV6OvRwPM2fV+SGg5anRsC\n7Dofq9i+hHmRrk38ALBrQqNf013KtIJcgqTCkJhQ0ISYrg2Rt5Em8ErxcSEr3Pbw\nP9jbeV3yjNPGWh9QQBV7DIKAxHdvsr34GlYzJWbbGQeSjM7ILB2VlrnlLuv4DhoI\nZloQjrWwD23qOKVxKPoSHFCYAPjg6/T/5bjlGzrzgsqaxx1/vGS8PfWpTAG/HSy+\nSNfXQ+VJAgMBAAECggEAJ9Dw129v5dNKQilIvfCCUZsSiJpHTSxVZvsCoEgA+IWW\nut6jHNO2ODh+tQKsA33GEZ8lFjfPcHJiUHTV4KIeL/Xkoac9anTsApqYFVaOiyO+\nLMPgDUMepq++AZXugayGUPj2zPM4EWKfcPGAXhMk3liuV+Uz9ymc6C+xdaFHKzOl\nahgBNVGreDmRtX2HA2ybAFMMeVdBDerd2sElWYKlSramRXvj8BgDqd1aAp3gH208\nL0/zUnp8aZH9b4CSXE4whmYr4zm2W5vuzWui1GdclYyLL95w5YrtWES8IBN2E1eO\neXgNmoswCGidzF6bSNEm3Jv9e+sneKP+9lbn9SsKFQKBgQDwhUlAhPUefrMYjMem\n2sbaB+PfpYRH4QW63tbBUvVkEW5mhITZQZ8lqtGM7OUPF/OnAmw/rR80C26BOxBD\nV9vfQPHkMxgQWl66O0OyJ52prMZLixspXWeDdbFcRQqBqXMzmZfvulHiabRelIkP\n0tfi5uUAi+T2HfuV3/sp5FPsgwKBgQC6lqdajWSzw69IqwirUgI7uRys2cQdq7RG\nIrq7ROQaHtQCUIArCd2Q0/q1L9kZp4HNA4oqo2/eOld0sAY9CGP5HRkOs7IU6nix\na18WUuGV7efdLL9CDLUVEyevJ6WUFEXMpaMOCXWYqU2IXid+sl8WKFU5SpbZwdoa\nFlsOCSzVQwKBgAudlD0ObrwLSGDuI5I2TJYo/WNGng3OmzU8H8j0Va+AfAFtcvD/\nD02FY1tX8XP6JyUwo8Ore69KwgpxrMZjztWIUGZB5W6cvqhlxk4rRZz1IBpz3Fry\nDNa3b1pSZ0B9y3d5enH0YJH7ot9ScxAVkaF+nx6YovUT25uQVpPeWAM7AoGAbjrk\nYWWYsW6QlhCczYFkWl4Qp7j62ECA/tIzmMCpNRkzTK68GTD52T6yJOpAipxf3XsS\n2/+z7ghvdDstZE8ZqKjdDcdxFFQ0uzPgd/K83HMxAIQX9XBGZk3rqtl0Q1f6qFzO\nSFOkSmzypfZhxMKh1Bg9yNvc5IZWUAUXA+K9vrsCgYAIw4d5GSkMMn+r7VlaCRCL\nO+o9ddHQtulbf/hJjZ4fRXpd2L5f6/4TIsxC6eQ69QR57tu5UHa5cPNjYTDXrOCE\ndyiMpAMkscWVRf1clYycEsSvXAOCqrQIuUhEorn6Uu59/tFacNSTmv6VdmEEOV+v\ntEBUpE8FIQhP3XzZwSxVoA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "g7fx-sheets-bot@new-g7fx-trading-automation.iam.gserviceaccount.com",
+  "client_id": "112757047003489190191",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/g7fx-sheets-bot%40new-g7fx-trading-automation.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

@@ -1,0 +1,31 @@
+0,1,2,3,4,5,6,7
+2025-08-12,"• Core Principle: Embrace momentum on powerful prints with a primary bias towards follow-through, not fade. Implement mid-session prompts for disciplined decision-making and create a tiered exit plan to lock in ATR target and extend with footprint confirmation.
+
+• Yesterday’s Lessons & Debrief: If data surprises to the upside, bias strongly toward momentum continuation off VAH/VWAP. Use structured exits and reinforce mid-morning checkpoints to reassess bias and flow. Add thin-volume alert for holiday or half-day sessions and widen stops on macro headline setups.
+
+• Weekly Lessons & Debrief: Add logic to bypass mid-session checkpoints during low-volume days. Pre-check for holiday distortions in order flow or VWAP behavior. Create a Tariff Shock Tiered Template and add a Liquidity Filter for volume and headline shock scenarios.
+
+• Monthly Lessons & Debrief: Refine Mid-Session Logic to issue alerts only if price movement or retrace exceeds threshold. Add Stop Adjustment Rule for headline gaps and establish a Neutral Bias Lock-In when open is quiet and low volume. Trigger-Based Mid-Session Checks only if ±5 pts move occurs.
+
+• Execution Cue: Use a tiered exit strategy with TP1 = ATR, TP2 = 1.5×ATR + trailing stop on clean momentum. Implement a Fed Rumor Pause Rule to stand aside for 15 minutes and reassess upon flash headlines. Add a Crypto Bias Overlay to tie crypto strength to bullish momentum scenarios.
+
+• Contextual Note: Set event-based alerts to TSMC, Netflix, crypto, and Fed commentary. Delay new trades for a cooldown period after material Fed remarks. Monitor pre-market earnings surprises as bias triggers and adjust trade size or delay entry when ES futures rally >0.3% pre-open.","• HTF Structure:
+The yearly VWAP is at 4629.53 with a band width of 223.26, indicating a wide range of price movement over the year. The quarterly VWAP is significantly higher at 6127.83, suggesting a bullish trend in the recent quarter. The monthly VWAP is slightly lower at 6038.19, indicating a possible slowdown in the bullish trend. The weekly VWAP is higher again at 6272.86, suggesting a possible resumption of the bullish trend. The intraday VWAP is the highest at 6350.85, indicating strong buying pressure in the short term. There are no significant LVNs or HVNs to note.
+
+• Prior RTH Narrative:
+The prior RTH narrative is neutral and compressed, with selling pressure. The ATR(14) is 3.12, indicating low volatility. The footprint shows a recent delta of -2345, suggesting a strong selling pressure. The DOM data is not available.
+
+• Overnight Auction:
+The overnight auction is skewed towards the upside, with the intraday VWAP at 6350.85, higher than the weekly, monthly, and quarterly VWAPs. This suggests that buyers were more aggressive in the overnight auction, potentially trapping short sellers.
+
+• Contextual Notes:
+The VWAP compression from the quarterly to the monthly timeframe suggests a slowdown in the bullish trend, but the weekly and intraday VWAPs suggest a possible resumption of the trend. The recent delta of -2345 indicates strong selling pressure, but the higher intraday VWAP suggests that buyers are stepping in. The lack of significant LVNs or HVNs suggests a lack of clear support or resistance levels.
+
+• Auction Type Bias:
+Given the higher intraday VWAP and the lack of significant LVNs or HVNs, the auction type bias is towards the upside. However, the strong selling pressure indicated by the recent delta and the compressed VWAPs suggest potential for a reversal. Traders should watch for signs of DOM stacking or a directional imbalance to confirm the bias.","20:11 | Mediterranean chain Cava lowers forecast after disappointing same-store sales growth | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+19:20 | Retirees are now at risk from politicized inflation data | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+18:54 | If the inflation data go Trump’s way, will you trust it? | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+17:22 | There’s ‘no evidence’ of tariff inflation, top Trump aide says. Is he right? | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact
+15:36 | Why these two Fed officials are cool to the idea of a September rate cut | NEWS | Forecast: N/A | Previous: N/A | Cue: Monitor sentiment impact","- Scenario 1: If the market breaks above the daily VWAP and holds, we could see an initiative move towards the upper band of the daily range. Target would be the ATR of 3.12 points above the breakout level.
+- Scenario 2: If the market fails to break above the daily VWAP, we could see a responsive move back towards the lower band of the daily range. Target would be the ATR of 3.12 points below the VWAP.","If the market breaks above the daily VWAP and this is confirmed by an increase in buying volume on the DOM and a positive delta on the footprint, then initiate a long position. If the market fails to break above the daily VWAP and this is confirmed by an increase in selling volume on the DOM and a negative delta on the footprint, then initiate a short position. The 'neutral' and 'compressed' tags suggest a lack of clear directional bias, so be prepared to quickly exit positions if the market does not follow through in the expected direction.
+Tags: {'vwap_skew': 'neutral', 'vwap_compression': 'compressed', 'delta_bias': 'selling'}","{'vwap_skew': 'neutral', 'vwap_compression': 'compressed', 'delta_bias': 'selling'}","{'tsv': True, 'ocr': False}"
